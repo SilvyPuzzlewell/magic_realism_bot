@@ -1,0 +1,8 @@
+lagoon
+lake
+ocean
+pond
+pool
+river
+sea
+swimming pool

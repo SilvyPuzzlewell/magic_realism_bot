@@ -1,0 +1,191 @@
+@gender mf
+accountant
+acrobat
+admiral
+alchemist
+ambassador
+anaesthetist
+anthropologist
+archaeologist
+architect
+archivist
+army major
+army officer
+artist
+assassin
+astrologer
+astronaut
+astronomer
+attorney
+bank manager
+basketball player
+beauty therapist
+billionaire
+bishop @m
+book collector
+bookshop owner
+boy @m
+bureaucrat
+busboy
+butler
+carpenter
+celebrity
+charioteer
+chef
+child
+circus performer
+clairvoyant
+clerk
+clinical psychologist
+clown
+cocktail waitress @f
+college professor
+composer
+congressman / congressmen @m
+congresswoman / congresswomen @f
+cook
+court jester
+courtesan @f
+dancer
+dental hygienist
+dentist
+detective
+doctor
+doctoral student
+door-to-door salesman / door-to-door salesmen @m
+drag queen
+economist
+entrepreneur
+eunuch
+exotic dancer
+fashion stylist
+field marshal
+film director
+fisherman / fishermen
+flight attendant
+flute player
+fortune teller
+game show host
+gas station attendant
+geisha @f
+girl @f
+gladiator
+goatherd
+governess @f
+grandfather @m
+grandmother @f
+hacker
+hair stylist
+hairdresser
+hermit
+high school teacher
+historian
+homeless person
+homeopath
+HR manager
+huntsman / huntsmen
+innkeeper
+Instagram celebrity
+intellectual
+judge
+lawyer
+librarian
+literary critic
+little boy @m
+little girl @f
+lute player
+man / men @m
+Marxist
+math teacher
+mathematician
+metaphysician
+midwife
+millionaire
+monk @m
+mother @f
+Mother Superior / Mothers Superior @f
+movie producer
+murderer
+naturopath
+necromancer
+neurosurgeon
+nobleman / noblemen @m
+novelist
+nun @f
+nurse
+office manager
+old lady / old ladies @f
+old man / old men @m
+old woman / old women @f
+opera singer
+parish priest
+pastry chef
+peasant
+personal trainer
+pharmacist
+philosopher
+physician
+pianist
+pirate
+poet
+politician
+porn star
+priest @m
+professor
+professor of English literature / professors of English literature
+psychiatrist
+psychic
+psychologist
+quantum physicist
+rabbi
+rapper
+realtor
+record producer
+restaurateur
+sailor
+scholar
+schoolmaster @m
+schoolmistress / schoolmistresses @f
+schoolteacher
+scientist
+Scientologist
+screenwriter
+scribe
+sculptor
+secretary
+servant boy @m
+sex worker
+shaman
+shepherd
+shopkeeper
+showgirl @f
+social media manager
+sociologist
+software developer
+soldier
+solicitor
+sous chef
+spice merchant
+stonemason
+supermodel
+tax accountant
+teacher
+teenager
+temple dancer
+theatre director
+theologian
+time traveller
+translator
+travel agent
+undertaker
+university professor
+university student
+veterinarian
+vicar
+video game designer
+violinist
+watchmaker
+woman / women @f
+woodcutter
+Young Adult writer
+YouTube star

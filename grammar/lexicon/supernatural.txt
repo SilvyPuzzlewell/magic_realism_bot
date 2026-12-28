@@ -1,0 +1,18 @@
+@gender mf
+angel
+archangel
+Egyptian god @m
+fairy
+genie
+ghoul
+goddess / goddesses @f
+golem
+Greek god @m
+mermaid @f
+necromancer
+sorcerer @m
+sorceress / sorceresses @f
+vampire
+warlock @m
+witch / witches @f
+wizard @m

@@ -1,0 +1,72 @@
+Alan Turing @m
+Aretha Franklin @f
+Benjamin Franklin @m
+Bernie Sanders @m
+Beyoncé @f
+Billie Holiday @f
+Britney Spears @f
+Brutus @m
+Catherine the Great @f
+Cher @f
+Cleopatra @f
+Confucius @m
+David Bowie @m
+Donald Trump @m
+Edith Sitwell @f
+Emmeline Pankhurst @f
+Eva Peron @f
+Florence Nightingale @f
+Fozzie Bear @m
+Galileo @m
+Gautama Buddha @m
+George Washington @m
+Gertrude Stein @f
+Hillary Clinton @f
+J. D. Salinger @m
+Jane Austen @f
+Jeremy Corbyn @m
+Joan of Arc @f
+Johann Sebastian Bach @m
+Judas Iscariot @m
+Kanye West @m
+Kate Bush @f
+Kermit the Frog @m
+Kim Kardashian @f
+Leonardo da Vinci @m
+Leonardo DiCaprio @m
+Lord Byron @m
+Mahatma Gandhi @m
+Maria Callas @f
+Marie Antoinette @f
+Marie Curie @f
+Martin Luther King @m
+Michelangelo @m
+Miles Davis @m
+Mussolini @m
+Nancy Reagan @f
+Nero @m
+Nikola Tesla @m
+Pablo Picasso @m
+Pikachu @m
+Princess Diana @f
+Queen Victoria @f
+Ronald McDonald @m
+Ronald Reagan @m
+Rupert Murdoch @m
+Sailor Moon @f
+Santa Claus @m
+Steve Wozniak @m
+Sufjan Stevens @m
+Taylor Swift @f
+Ted Cruz @m
+the goddess Athena @f
+the Koch brothers @n
+Tori Amos @f
+Truman Capote @m
+Tutankhamun @m
+Vincent van Gogh @m
+Vladimir Lenin @m
+Vladimir Putin @m
+Walt Disney @m
+Werner Herzog @m
+William Shakespeare @m

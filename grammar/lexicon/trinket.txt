@@ -1,0 +1,8 @@
+candle
+copper coin
+diamond ring
+prism
+shard of glass
+silver thimble
+steam-powered device
+teapot

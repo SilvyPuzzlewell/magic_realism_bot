@@ -1,0 +1,99 @@
+Airbnb rental
+amusement park
+anthill
+art gallery
+auto repair shop
+ballroom
+basilica
+bathroom
+bedroom
+beehive
+brothel
+butcher shop
+café
+cake shop
+candy store
+castle
+cathedral
+cemetery
+chapel
+church
+cinema
+circus tent
+city
+Coliseum
+concert hall
+conservatorium of music
+crypt
+dive bar
+drugstore
+duck pond
+dungeon
+elementary school
+emergency room
+ferris wheel
+five-star hotel
+football stadium
+garbage dump
+garden
+gas station
+gold mine
+gym
+hardware store
+high school
+high school classroom
+hospital
+house of mirrors
+Irish pub
+K-Mart
+labyrinth
+laundromat
+library
+lighthouse
+liquor store
+mansion
+mattress store
+maze
+McDonald's
+merry-go-round
+motel
+New York subway station
+nightclub
+Olympic stadium
+opera house
+outlet mall
+palace
+panopticon
+pharmacy
+police station
+post office
+prison
+prison cell
+psychiatric hospital
+psychiatrist's consulting room
+pyramid
+railway station
+reptile park
+rollercoaster
+sexual health clinic
+shopping mall
+skyscraper
+sorority house
+souvenir shop
+stadium
+staircase
+supermarket
+swimming pool
+synagogue
+temple
+termite mound
+theme park
+torture chamber
+tower
+university lecture theatre
+video arcade
+waiting room
+Wal-Mart
+Wholefoods
+yurt
+ziggurat

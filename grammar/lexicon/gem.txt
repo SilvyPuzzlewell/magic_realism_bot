@@ -1,0 +1,9 @@
+amethyst
+diamond
+emerald
+moonstone
+opal
+pearl
+ruby / rubies
+sapphire
+topaz / topazes

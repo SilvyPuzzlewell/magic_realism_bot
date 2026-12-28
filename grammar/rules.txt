@@ -1,0 +1,233 @@
+# name = alternative | alternative | ...   (continue with lines starting "|")
+# "*N" after an alternative weights it; "@m"/"@f" makes it set the pronoun gender.
+# Names not defined here are word lists in lexicon/.
+
+# --- people ---------------------------------------------------------------
+occupation = {job} *8 | {ruler_title} *2 | {supernatural}
+person = {job} *8
+  | {nationality} {job} *6
+  | {personality} {job} *3
+  | {age} {job} *2
+  | {personality} {nationality} {job}
+  | {ruler} *4
+  | [{nationality} |{personality} |{age} |]{supernatural} *2
+  | {ancient_nationality} {job}
+  | {century} {job}
+  | {age} {nationality} {job}
+  | medieval {job} *0.3
+  | {organisation} *0.3
+  | {thing} *0.7
+ruler = {ruler_title} *3 | {nationality} {ruler_title} *3 | {personality} {ruler_title} *2
+  | {age} {ruler_title} | {ancient_nationality} {ruler_title} | {century} {ruler_title}
+  | [{nationality} |{personality} |]{supernatural} | [{nationality} |{personality} |]politician | [{nationality} |]field marshal
+age = {#12-99}-year-old *4 | 100-year-old | teenage
+ancient_person = {ancient_nationality} {job} *3 | {ancient_nationality} {ruler_title} | ancient {job} | ancient {nationality} {job} | {job} *2
+  | {century} {nationality} {job} | time traveller from ancient [Egypt|Rome|Greece] | time traveller from {historic}
+past_person = {occupation} | {nationality} {occupation} *3 | {century} {occupation} | medieval {occupation}
+  | [ancient|medieval] {nationality} {occupation}
+past_life = {century} {nationality} {occupation} | {nationality} {occupation} *2 | {ancient_nationality} {occupation}
+  | {century} {occupation} | ancient {occupation} | {animal} | sentient {thing} | {occupation} from {place}
+quiet_person = little girl @f | little boy @m | old lady @f | old woman @f | witch @f | {occupation} *2
+  | beautiful man with {color} eyes @m *0.5 | beautiful woman with {color} eyes @f *0.5
+crowd_members = {job.s} *3 | philosophers | alchemists | metaphysicians | professors | theologians | monks | popes | nuns
+  | university students | quantum physicists | {supernatural.s}
+crowd = [secret society|learned society|coven|committee|fraternity|sorority|ancient order|group] of {crowd_members}
+questers = {creature.s} *2 | {job.s}
+organisation = {nationality} [lobby group|political party|think tank|steering committee|government department|academic committee|departmental committee|board of directors|government bureaucracy|political action committee|TV station|bureaucracy]
+cook = {chef_word} *2 | {nationality} {chef_word} | {personality} {chef_word} | {age} {chef_word}
+chef_word = chef | cook | sous chef | pastry chef | restaurateur
+judge = judge | {nationality} judge *3
+visitor = time traveller from ancient [Egypt|Rome|Greece] | {mythical} from the future
+  | {nationality} {occupation} from the year {#,3000-90000~1000} AD | time traveller from {historic}
+beauty = beautiful woman @f | beautiful man @m
+visitor_kind = little boy | little girl | old lady | old woman | {occupation} | witch | beautiful man with {color} eyes | beautiful woman with {color} eyes
+
+# --- creatures and things -------------------------------------------------
+creature = {animal} *4 | {mythical} *2
+small_thing = {animal} | {thing} | rainbow
+giant_thing = enormous {mythical} | sentient {thing} | {size} {animal} | {occupation} disguised as a {animal}
+  | {size} {mythical} | {thing} with the mind of a {occupation}
+thing = {object} *8 | {animal} *5 | {building} *3 | {cosmic} *2 | {plant} *2 | {fruit} | {food} *2 | {gem} | {vessel}
+  | {mythical} | {instrument} | {bodypart} | {occupation} *2 | {material} {object} *2 | {material} {building}
+  | {material} {animal} | {size} {animal} | {text} | {clothing} | [{nationality}|{personality}] {occupation} *2
+building = {structure} *6 | {landscape} *2 | {cosmic}
+plant = {tree} *2 | {flower}
+fruit_or_tree = {fruit} *2 | {tree} *2 | {flower}
+floater = {material} {building} *2 | {building} | {plant} | {object} | {cosmic} | {material} city
+curio = {thing} *3 | constellation | hobbit | warlock | little boy's mind | universe
+curio_object = {material} {object} | clockwork {animal} | {thing} | {thing} that can [sing and dance|write poetry|compose operas|tap-dance]
+  | miniature black hole | magic alarm clock | {thing} covered in {gem.s}
+device = crystal ball | tiny crystal | tiny glass sphere | telescope | magnetic device | mechanical device | Swiss-made watch
+  | steam-powered device | tiny clockwork device | tiny brass device | diamond ring | silver thimble | magnet | button
+  | {gem} | piece of rose quartz | small metal sphere | shard of glass | sequence of {#10-30} numbers | button-up shirt
+  | {material} {object} | {object} | {fruit} | {tree} | machine | pair of binoculars | pair of spectacles
+  | [tiny|giant] machine made of {substance}
+acquire = buys | finds | discovers | owns | searches for
+charm = {thing} *3 | {material} {flower} | talisman | {size} {object} | {text} | {clothing}
+  | {substance} {flower} | {color} {fruit}
+stuff = {thing.s} *3 | {abstract} | {substance} *2 | {liquid}
+old_text = {century} {text} *2 | handwritten {text} | leather-bound {text} | long lost {text} | medieval {text}
+  | mystical {text} | ancient {text} | Renaissance book | {nationality} {text} *2 | legendary {text} | Renaissance {text}
+event = {event_kind} *5 | {creature}'s death | {occupation}'s [smile|sigh] | act of [defecation|sexual intercourse|martyrdom]
+discipline = {field} *4 | [kind|type] of [{thing}|{abstract}] | {abstract}
+celestial_body = The Sun | The Moon | The International Space Station
+
+# --- wild card used where the bot would accept almost any noun phrase -----
+anything = {abstract} *12 | {thing.s} *5 | a {thing} *2 | {figure} | all {animal.s} *0.5 | {book} | {popculture} *2 | {historic}
+  | {place} | {celestial} | {company} | {fictional} | {substance} | {liquid} | {food.s}
+  | a [{material}|{size}] {thing} | people named [Richard|Diane|Steve] | the color {color}
+  | [women|men|everyone] whose name begins with the letter {letter} | the letter "{letter}"
+  | the letters "{letter}", "{letter}" and "{letter}"
+letter = D | E | F | I | K | M | O | P | R | S | T | U | V | W
+notion = {abstract} *8 | {popculture} | {figure} | {historic} | {company} | the letter "{letter}"
+figure = {famous} *5 | {philosopher} | {composer}
+destroyable = {celestial} *3 | {planet} | a {cosmic} | reality | the entire world | the human race | the universe
+  | the laws of thermodynamics | time and space | the world's first-born sons | the children of earth
+
+# --- predicates, reactions and sayings ------------------------------------
+activity = playing chess | praying | singing | sleeping | dancing | whispering | playing golf | smoking weed | masturbating
+  | checking Grindr | smoking cigarettes | laughing at the idea of {abstract} | reading the Communist Manifesto
+  | standing perfectly still | doing nothing at all | eating a {food} | painting a picture of a {animal} | weeping
+  | combing {his} [hair|pubic hair] | brushing {his} [hair|teeth] | singing Cher's "Believe" | stealing a {animal} | forgetting about a {mythical} | vomiting
+  | getting high | chewing gum | snoring | singing the Star-Spangled Banner | having a telephone conversation
+  | sniffing amyl nitrite | smoking meth | drinking {drink} | shooting up heroin | riding a bicycle | sitting | crying
+  | whistling | laughing | painting | having sexual intercourse | checking {app} | eating {food.s} | burning
+  | thinking of the color {color} | thinking about {anything}
+where = [in|inside|on top of] a [{material} |{size} |haunted |]{building} *4 | inside a {thing} | inside {planet}
+  | in the belly of a {animal} | in a little [boy|girl]'s mind | at the bottom of the [Atlantic Ocean|Mediterranean Sea|Marianas Trench]
+  | inside an infinitely large maze. The maze is located in {place}
+scene = in a {building} in {place} *4 | in the lobby of Trump Tower | in the Führerbunker | at the Battle of Stalingrad
+  | in the Paris Catacombs | on the deck of the Titanic | in the White House Situation Room | in the ancient agora of Athens
+  | in an air-raid shelter during the Blitz | at the base of the Eiffel Tower | in a board meeting of {company}
+  | on a college campus in {place} | in the Texas Book Depository on November 22, 1963 | in the town square in medieval Florence | in a {building}
+  | in Sarajevo just before the assassination of Franz Ferdinand | inside an Uber in {place} | on a New York subway station
+  | in an Apple Store in {place} | on top of a {material} {building}
+reaction = Nobody pays much attention. | {He} starts to cry. | {He} laughs. | {He} is breathing heavily.
+  | {He} feels out of place. | {He} knows exactly what to do. | {He} has a message to deliver.
+  | a [little boy|little girl|old man|old woman] knows why {he} has come.
+greeting = I have come to [kiss|hug|exact revenge upon] you. | I am here to marry you. | I am your mother. | I have come to take you home.
+saying = I like {thing.s}. | Stay focused. | Everyone should be a {occupation}. | Don't be {adj}. | Don't wear {clothing.s}.
+  | Be nice to {occupation.s}. | Leave this world. Make a new life on {planet}. | Beware of {age} {ruler_title.s}. | This will never work. | It will never work. | Beware of {thing.s}. *2 | I am your mother.
+  | I hope you like [{food.s}|{fruit.s}]. | Look for the sign of the {material} {animal}. | Don't do it. | Be polite to {occupation.s}.
+  | Be generous to {thing.s}. | Be nasty to {animal.s}. | Be kind to {occupation.s}. | Be wary of {occupation.s}.
+  | Be compassionate to {occupation.s}. | Be skeptical of {animal.s}. | Beware of {personality} {ruler_title.s}.
+  | Take more risks. | You are amazing. | You are beautiful. | Everyone should be {adj}. | I love {place}.
+  | I am your biggest fan. | Hang in there, baby. | I hope you remember me. | I've changed. | Marry me. | Stop.
+  | Relax. | I've come back. | Read more {philosopher}. | I'm in love with you. | You'll never amount to anything.
+  | Everything is going to be OK. | Don't be worried. | I told you I would return. | I am your father. | Hey.
+  | Beware of the colour {color}. | I love thinking of the color {color}. | Look for a {tree}. It will be your guide.
+  | I really like eating a {food}.
+doom = This is the end. | This is how it ends. | This is the end of time. | That's a bad omen. | That {thing} will kill us all.
+doom_speaker = a {occupation} says: "{doom}" | a beautiful [man|woman] with {color} eyes says: "That {thing} will kill us all."
+  | Nearby, a {occupation} is {activity}. | a {occupation} says: "I feel {adj}."
+omen = {doom_speaker} *2 | Then {liquid} begins falling from the sky. | Then tiny {animal.s} begin raining from the sky.
+  | Then a {animal} says: "That {thing} belongs to me." | {escaped}
+escaped = It has escaped from [the dream of a {nationality} {occupation}|a [panopticon|maze|labyrinth] in {place}].
+garden_reaction = plots to steal it | searches for it | writes a {text} about it *2
+transformation = turn into a {thing} *3 | think they are a {thing} | believe they are a {thing} | disappear and reappear in {place} | become a {occupation}
+  | fall in love with one particular {occupation}
+brief_action = blinks {his} eye | boils the kettle to make a cup of tea | counts to ten | catches a bus to {place}
+  | flies [business|economy|first] class to {place} | sneezes | belches | ties {his} shoelace | hears a church bell ring
+  | hears a grandfather clock strike 12 | recites the Lord's Prayer | throws a ball in the air and catches it
+  | whistles a song | listens to {song} | watches {movie} | watches an episode of [The Simpsons|Family Guy] | hiccups
+ghost_detail = {He} keeps repeating [one word|a strange phrase|a mysterious phrase|an odd phrase]: "{ghost_phrase}"
+  | {He} carries a [{thing}|{device}] in {his} hands. | {He} is extremely {adj}.
+  | {He} was [killed|murdered] by a [{creature}|{occupation}|hungry {animal}|hungry {building}|giant rat|cloud of {abstract}].
+ghost_phrase = The {animal} is {adj}. | {place} is [{activity}|brushing her hair]. | The {personality} {animal} is {activity}. | The {personality} {object} is dancing.
+  | {one_word}. | The {age} {plant} is getting high.
+one_word = {thing.s} *3 | {object} | {bodypart} | {adj} | forgotten
+riddle = I look like a {thing}, sound like a {sound} and am made of {substance}. What am I?
+  | I wear a {clothing}, and I am found in a {building}. What am I?
+  | What has a {bodypart} and a {bodypart}, but not a {bodypart}?
+  | Why did the {personality} {animal} walk into the {building}?
+  | Why is a {thing} like a {thing}? *2
+  | Why is [the {animal}|a {occupation}|a {mythical}] {activity} in the {building}?
+  | What is always {riddle_adj} but never {riddle_adj}, and always {riddle_adj} but never {riddle_adj}?
+  | What is {adj}, has [{#2-20}|{count}] {bodypart.s}, and is found in a {building}?
+riddle_adj = up | small | dark | late | early | tiny | clean | far | near | dirty | intentional | accidental | behind | foolish | fast | square | loud | wet | round | large | young | between | slow
+asker = {creature} | {person}
+better_version = {gerund} {thing.s}. *3 | {gerund} {abstract}. | {gerund} {food.s}. | Playing chess. | Doing nothing at all.
+  | Snoring. | Brushing {his} [teeth|hair]. | Riding a bicycle. | Painting. | Smoking weed. | Getting drunk on {drink}.
+  | Having sexual intercourse. | Sniffing amyl nitrite. | Turning into {thing.s}. | Getting high. | Smoking cigarettes. | Praying.
+  | Shooting up heroin. | Dancing. | Vomiting. | Whispering. | Drinking {drink}. | Playing golf. | Eating a {food}.
+gerund = Remembering | Kissing | Thinking about | Hugging | Forgetting | Forgetting about | Eating | Swallowing | Painting a picture of
+  | Killing | Exacting revenge upon | Dancing all night with | Taking a photograph of | Having sexual intercourse with
+  | Poisoning | Torturing | Giving birth to | Proposing marriage to | Having a passionate love affair with
+controller = a {thing} *4 | a {material} {thing} | a {size} {animal} | {count} {crowd_members} | a group of {job.s}
+  | a {crowd} | {abstract} | {famous} | {popculture} | people named [Richard|Diane|Steve] | {#2-20} {animal.s} | a {occupation} living in a {material} {building} | {company}
+  | the Queen of Spades | a {nationality} {occupation} | {count} {animal.s} | a {thing} in {place}
+controlled = capitalism | society | the economy | our destiny | everything | our lives | the stars | the world | language
+  | {nationality} society | the {nationality} economy | the government | {popculture} | mathematics | random numbers
+  | the Milky Way | starlight | the President of the United States | {his} [destiny|life] | the media | America | {celestial}
+control_verb = secretly being controlled by | being controlled by | being masterminded by
+  | secretly being manipulated by | under the spell of | under the control of
+long_time = {#,1000-9000~100} *2 | {#2-299} million | {#2-299} billion
+list_item = a {thing} *2 | {abstract}
+tarot_reading = Beware of {thing.s} *2 | It means that [{abstract}|{historic}] is in your future | Your destiny is to be eaten by a [{animal}|hungry {animal}|{thing}|cloud of {abstract}]
+  | Your destiny is to become a {occupation} | You will marry a {nationality} {occupation} | You will be killed by a {nationality} {occupation}
+quest_aim = steal a {size} {gem} | overthrow a {creature} | reach [{celestial}|{historic}] | do battle with a {size} {animal}
+  | defeat a [{nationality}|{personality}] {occupation} | find a lost [{object}|machine] with the power to create {anything} | kill an extremely powerful {mythical}
+  | find their long lost {relative} | defeat the {mythical} terrorizing {place} | find the lost king of {place}
+  | steal a {material} statue of a {animal} | steal a rare copy of {book} | besiege a {material} {building} | fight in the Napoleonic Wars | do battle with a {thing}
+  | find a {material} [city|{landscape}] where a magic {gem} is hidden | steal a huge {gem} from a {occupation}
+  | [free|rescue] a {occupation} who has been [imprisoned|trapped] in a {thing} by a {creature}
+  | find a mysterious [mechanical device|{device}] with the power to destroy {destroyable} | find out if {mythical.s} are real
+prophecy = be [drugged|poisoned|imprisoned|kidnapped|swallowed|worshipped|murdered|destroyed|killed|hugged] by a {thing} *4
+  | [fall in love|get drunk|have a passionate love affair] with a {thing}
+  | be murdered by a {age} {nationality} {job} | [befriend|sell|swallow|tickle|own|forget|destroy] a {thing} | write a book about a {mythical}
+  | dance all night with a {text} | play a game of {game} with a {thing} | be worshipped by a cloud of {abstract}
+other_world = another world | another dimension | a parallel universe
+other_world_detail = It is located inside [{celestial}|{planet}|moonlight]. | It is located inside a {thing}. *2 | In that place, {anything} does not exist.
+  | There, {anything} does not exist. | It is made of {stuff}. | It is made of {celestial}. | It is filled with {thing.s}. *2
+  | It is filled with {thing.s} and {thing.s}. | It is ruled by a {thing}. | It is like {place}, with more {thing.s}.
+  | It is like {place}, except everything is made of {stuff}.
+dream_core = what you are looking for | {gift_abstract} | your long lost [husband|wife|brother|sister] | a {occupation}'s mind
+dream_verb = tickle | forget about | exact revenge upon | write a {text} about | play a game of {game} with | befriend | kiss | swallow
+  | hug | talk about | remember | propose marriage to | paint a picture of | steal | have a passionate love affair with | eat | poison | destroy
+gift = a [{material}|mechanical] {thing} | a {thing} covered in {gem.s} | a {material} {object} | a {thing} that can [write poetry|sing and dance] | {count} {weather.s}
+  | a miniature {thing} | a mechanical universe | an invisible {object} | a {thing} that can [tap-dance|compose operas] | a {thing}
+  | a magic {gem} | a clockwork {animal} | an invisible sequence of {#10-30} numbers
+gift_abstract = your true love | the meaning of life | your heart's desire | the answer | a {cosmic}
+sense = see | hear | smell | touch | taste | read | climb | love | experience | marry | have sex with
+harm = destroy | poison | strangle | torture
+ordinal = 16th | 12th | 4th | 21st
+when = At {clock_time} *3 | On Christmas Eve | On New Year's Eve | On All Hallow's Eve | On the night of the full moon
+  | During a lunar eclipse | During a solar eclipse | During the winter solstice | During the middle of the night
+  | Just before sunrise | One night
+clock_time = 11 o'clock | 2 o'clock in the morning | 3am | dawn | dusk | midnight | twilight | the stroke of midnight
+
+# --- shared endings and tasks ---------------------------------------------
+quest_end = sets out to find it | [devotes|dedicates] {his} life to finding it *2 | becomes obsessed with finding it
+turn_reaction = {He} doesn't really mind. *2 | {He} is secretly pleased. | {He} becomes world-famous. | Life goes on as normal. | Nobody notices.
+  | Ashamed, {he} flees to {place}. | Then a {animal} eats {him}. | {He} finds that {he} prefers it that way. | {His} lover is secretly pleased.
+  | {He} writes a {text} about it. | It helps {him} understand the true meaning of {abstract}. | a {occupation} wishes to write a {text} about it.
+hear_reaction = [decides|plans|wishes] to [steal|eat|own|hug|tickle|smash|worship|visit|forget about|propose marriage to] it *3
+  | decides to have a passionate love affair with it | [decides|wishes] to burn it down | decides to see it for {himself}
+  | [decides|wishes] to smash it [to pieces|with sledgehammers] | decides to break it into a million pieces
+  | [sends a henchman|sends an army|despatches {his} bodyguard] to [burn it down|smash it with hammers|smash it to smithereens] *2
+hear_reaction_them = decides to [steal|destroy|kill|befriend] them *2 | [sends an army|sends a henchman|despatches {his} bodyguard] to [destroy|strangle] them
+game_task = [fight|climb|destroy|kill|forget|marry|talk about|take a photograph of|have sexual intercourse with|fall in love with] {anything}
+  | [fight to the death|race] against a {thing} | write a {text} about {anything} | count all the {thing.s} in {place}
+game_aim = the aim is to become a {thing} *2 | the aim is to be as {adj} as possible | the contestants need to find a {thing} in {place}
+  | [players|the players|contestants|the contestants|competitors] must {game_task} *3
+doing = eating | forgetting | forgetting about | giving birth to | killing | kissing | painting a picture of | poisoning | exacting revenge upon
+  | taking a photograph of | destroying | remembering | stealing | swallowing | marrying | torturing | hugging | talking to | serenading
+  | turning into | falling in love with | proposing marriage to | having sexual intercourse with | having a passionate love affair with
+  | playing a game of [{game}|charades] with | playing a tennis match with
+do_verb = get drunk with | own | propose marriage to | stab | worship | swallow | fall in love with | take a photograph of | play a game of {game} with
+business = clinic that treats | clinic for | firm advising | hospital for | school for | church especially for | practice that assists
+  | law firm that gives advice to | business that coaches | counselling service for
+client = {thing.s} *2 | {personality} {creature.s} *2 | {age} {creature.s} | {abstract}
+visitation = It keeps repeating one word: "{one_word}." | It keeps repeating a [mysterious|strange] phrase: "{thing.s}, {thing.s}, {abstract}."
+  | It carries a {curio} in its hand. | It has come to [eat|befriend|talk to|marry] everyone. | It has come to steal {abstract}.
+  | {when} it places [a {thing}|{thing.s}] into [everyone's|every little [boy's|girl's]] [mind|brain|ear]. *3 | {when} it starts {activity}.
+monster_detail = It has the mind of a [{nationality}|{century}] {occupation}. *2 | It feels [extremely |]{adj}. | It carries a {thing} in its hands.
+  | It keeps repeating one word: "{one_word}."
+fate = the world *2 | the entire world | the universe | the human race | time and space | the children of earth | the world's {animal.s}
+  | the world's [first-born sons|children]
+surreal_place = a {building} in {place} | a {building} | a city made of {stuff} | a [ruined|deserted] city | an underwater city | {place}
+  | a city which looks like {place}, but everything is [upside down|{color}] | a land ruled by a [{thing}|{creature}]
+  | {place}, which [lies in ruins|is flooded with {liquid}]
+surreal_end = You can hear the faint sound of a [{instrument}|{sound}|blues song]. | Ahead of you is a road paved with [{gem.s}|{thing.s}].
+  | Nearby, a [{quiet_person}|{animal}] is ringing a bell. | {liquid} begins falling from the sky. | {thing.s} begin raining from the sky.
+  | a [{occupation}|{creature}] appears and hands you a {thing}. | There you befriend a talking {animal}.

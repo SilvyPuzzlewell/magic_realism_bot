@@ -1,0 +1,33 @@
+archduke @m
+baron @m
+baroness / baronesses @f
+caliph @m
+congressman / congressmen @m
+congresswoman / congresswomen @f
+countess / countesses @f
+dictator @mf
+duchess / duchesses @f
+duke @m
+emperor @m
+empress / empresses @f
+field marshal @mf
+king @m
+maharajah @m
+monarch @mf
+politician @mf
+pope @m
+president @mf
+prime minister @mf
+prince @m
+princess / princesses @f
+queen @f
+satrap @m
+senator @mf
+sheik @m
+sorceress / sorceresses @f
+sultan @m
+tsar @m
+tsarina @f
+tyrant @mf
+vice president @mf
+viceroy @m

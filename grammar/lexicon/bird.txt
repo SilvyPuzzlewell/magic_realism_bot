@@ -1,0 +1,26 @@
+albatross
+alligator
+bald eagle
+butterfly
+crocodile
+dodo
+dragonfly
+duck
+eagle
+emu
+goose
+hen
+heron
+hummingbird
+magpie
+moth
+ostrich
+parrot
+peacock
+pterodactyl
+quail
+raven
+robin
+song bird
+swan
+vulture

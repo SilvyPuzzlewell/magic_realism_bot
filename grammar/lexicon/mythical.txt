@@ -1,0 +1,33 @@
+angel
+archangel
+centaur
+demon
+dragon
+Egyptian god
+elf / elves
+fairy
+garden gnome
+genie
+ghost
+ghoul
+goblin
+goddess / goddesses
+golem
+Greek god
+hobbit
+lake monster
+mermaid
+Minotaur
+monster
+orc
+poltergeist
+sea serpent
+sorcerer
+succubus
+unicorn
+vampire
+warlock
+werewolf
+witch
+wizard
+zombie

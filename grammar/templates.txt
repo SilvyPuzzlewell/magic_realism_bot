@@ -1,0 +1,555 @@
+# One template per line. Syntax is described in README.md.
+# Always write "a"; the clean-up pass turns it into "an" where needed.
+
+a {organisation} advocates for the interests of [{personality} {animal.s}|{age} {creature.s}|{anything}]. *5
+a {person} aims to [befriend|destroy|steal] every {thing} in {place}. *7
+a {nationality} TV station airs a show about {anything} that [continues|lasts|goes on] for {long_time} years. *8
+a {person} announces that {he} wishes to have sexual intercourse with {anything}. *2
+a {floater} [appears|floats|levitates] [above|over] {place}. [It is controlled by a {animal}.|a {occupation} is talking to it.|a {occupation} knows why it has come.|a {occupation} looks up at it.] *59
+a [little girl|old lady|little boy|old man] appears and hands you a {curio}. *9
+a {visitor} appears at the [christening|coronation|marriage|funeral|baptism] of a {nationality} {occupation}. It says: "{greeting}" *6
+a {ancient_person} [suddenly |]appears {scene}. {reaction} *48
+a {thing} made of {anything} appears in {place}. *63
+a {person} suddenly appears in {place}.
+a {thing} appears [before|next to] {figure}. It says: "{saying}" *22
+a {visitor} appears before you. {He} gives you a {thing} and says: "{saying}" *7
+a {thing} suddenly appears beside you. [Nearby, a {occupation} is {activity}.|{omen}] *6
+a {thing} appears [in a {building}|on top of a {material} {building}]. {omen} *8
+a {creature} [appears in a {building}|falls out of a {tree}|appears on top of a {material} {building}]. It has escaped from [the dream of a {nationality} {occupation}|a panopticon in {place}].
+a {asker} asks you to solve a riddle: {riddle} *18
+a {person} is trying to solve a riddle: {riddle} *10
+a [{cook}|{person}] bakes a [birthday cake for {anything}|cake made of {anything}]. *17
+a {ruler} bans people from owning {thing.s}. *13
+a {person} becomes a millionaire by buying and selling {historic}. *3
+a {person} becomes rich by selling {anything}. *16
+a {person} [becomes lost in|goes for a walk in|is sleepwalking in|is running through|rides {his} horse into] a [haunted|{material}] {building}. When {he} emerges, {he} realises {he} is a {occupation} from {place}. *18
+a {person} becomes obsessed with having sexual intercourse with {anything}. *7
+a {person} befriends a {size} {text}. *2
+a {person} from {place} begs a {mythical} to help {him} destroy {destroyable}. *8
+a {person} believes it is {his} destiny to [destroy|torture|poison|strangle|kill|murder] {anything}. *11
+a {person} {brief_action}. In that time, {he} lives [another life|a whole other life|for {#2-20} years|for {count} years] as a {past_life}. *41
+a {person} [builds|constructs|is building] a {building} [that is filled with|made of] {anything}. *43
+a {person} builds a [giant|gigantic|huge] {building} and fills it with {anything}. *9
+a {person} {acquire} a {device} which allows {him} to [communicate with {creature.s}|destroy {anything}|become a {landscape}|turn everything into {stuff}|make an infinite quantity of {thing.s}|turn into a {building}]. *48
+a {person} {acquire} a {device} [that|which] lets {him} see, hear, smell, touch and taste {anything}. *6
+a {person} {acquire} a {device} [that|which] lets {him} [talk to|sense the presence of|have sexual intercourse with|see] {anything}. *17
+a {person} {acquire} a {device} [that|which] gives {him} complete [control over|understanding of] {anything}. *8
+a {person} [{acquire}|draws] a map which shows the location of every {thing} in {place}. *20
+a {person} {acquire} a {device} which lets {him} see every [{thing}|{event}] [on earth|in {place}|happening around the world|since the birth of Christ|since the dawn of time]. *43
+a {person} buys a spell from a witch. It causes {him} to [be afraid of {thing.s}|believe {he} is a {occupation} in [{century}|medieval] {place}|gradually turn into a {thing}|grow an extra {bodypart}]. *14
+a {person} buys a spell from a witch. It makes {him} [forget every {text} {he} has read|think {he} is a {thing}]. *9
+a {flower} that can [create|destroy] {anything} grows in a {nationality} garden. a {occupation} {garden_reaction}. *8
+a {fruit_or_tree} [made of {anything}|as beautiful as [{abstract}|{celestial}]] [grows|is growing] in a {nationality} garden. a {occupation} {garden_reaction}. *21
+a {size} {thing} is [in|sleeping in] a {nationality} garden. a {occupation} {garden_reaction}. *8
+a {material} [{animal}|{occupation}] is sleeping in a {nationality} garden. a {occupation} {garden_reaction}. *11
+a {person} can move {thing.s} with {his} mind. *20
+a {creature} can move {building.s} with its mind.
+a {person} can see every {event} that has taken place in {place}. *6
+a [{person}|{thing}] catches a taxi to [a [{material} |]{building}|{celestial}|{abstract}]. *5
+a {person} catches {his} partner having sexual intercourse with {anything}. *6
+a {charm} causes [anyone|everyone] who [sees|touches|smells|wears|climbs|eats|enters|hears|reads] it to {transformation}. *40
+a {person} causes anyone who sees {him} to {transformation}. *6
+a [{century} |vintage ]bottle of {wine} causes [anyone|everyone] who drinks it to {transformation}. *5
+a {thing} celebrates [its graduation from university|the Fourth of July|Thanksgiving with a {animal} and a {animal}]. *11
+a {person} celebrates the anniversary of {his} marriage to a {food}. *2
+a {nationality} maestro conducts a [{composer} symphony|piano concerto|violin concerto|{composer} opera about {anything}] that lasts for {long_time} years. *8
+a {person} contracts a disease that turns {him} into a {thing}. {turn_reaction} *7
+a {organisation} [convenes|holds|has] a meeting about {anything} that [goes on|continues|lasts] for {long_time} years. *20
+a [{material} |{size} |]{building} covers the whole of {place}.[| {anything} is in the centre.| In the centre is a [{material} |]{thing}.| a [{material} |]{thing} is in the centre.] *23
+a {thing} [crawls|dances|skips|runs|walks|bicycles] across a [dinner plate|chess board|clock face|handkerchief|domino|piece of paper|{thing}]. *14
+a {small_thing} crawls out of a [{animal}|{occupation}]'s mouth. {omen} *9
+a {charm} creates feelings of {emotion} in everyone [around it|nearby|who [sees|touches] it|in {place}|within a [{#2-99}|{count}] metre radius]. *19
+a {person} dances all night with [a {material} {building}|{thing.s}|{abstract}]. *4
+a {person} [dances with|dines with|gets drunk with|gets married to|waltzes with|makes love to] {anything} [inside|on] a [{material} |haunted ]{building}. *46
+a {person} [decides|aims|is trying|hatches a plan] to [destroy|kill|murder|poison|torture|strangle] {abstract}. *31
+a {person} [decides|aims|plots|hatches a plan|is plotting|plans] to [steal|catalogue|befriend|destroy] every {thing} in {place}. *16
+a {person} decides to write a poem about every {thing} in {place}. *3
+a {person} decides to have sexual intercourse with every {bodypart} in {place}. *2
+a {ruler} declares war on {anything}. *21
+a {ruler} [decrees|introduces a law|passes a law] that everyone must [be [{adj}|a {occupation}]|drink [{drink}|{liquid}]|start {activity}|become a {occupation}|adopt a {animal}|try to {harm} {anything}|start thinking of the color {color}|have sexual intercourse with {historic}|be made of {stuff}]. *51
+a {ruler} decrees that there will be a new sign of the zodiac: The {thing}. *13
+a {person} [dedicates|devotes] {his} life to [writing a complete history of|making a list of] every {event} that has taken place in {place}. *8
+a {person} [defecates|farts|regurgitates|vomits] {anything}. *17
+a {old_text} describes a [{thing}|{event}|{size} machine made of {stuff}] that [enables you to control {anything}|gives you power over {anything}|kills everyone who is [{adj}|a {occupation}]|is capable of destroying {destroyable}|turns you into a {thing}|wishes to be a {occupation}]. *30
+a {old_text} describes a [method|way] of [having sexual intercourse|tying a knot|making toast|brushing your teeth] that [enables you to control {anything}|gives you power over {anything}|kills everyone who is [{adj}|a {occupation}]|is capable of destroying {destroyable}|turns you into a {thing}]. *20
+a {old_text} describes a [bath|cup|swimming pool|world|bottle|cathedral] filled with {anything}. *23
+a {old_text} describes a [child|man|woman|planet|universe|world] made of {anything}. *36
+a {old_text} describes a game in which {game_aim}. *10
+a {old_text} describes a {animal} with [{thing.s} instead of {bodypart.s}|a {thing} instead of a {bodypart}]. *11
+a {old_text} describes a [universe|world] where everything is [made of |]{stuff}. *11
+a {old_text} describes a [universe|world] where {anything} does not exist. *6
+a {old_text} describes a world where everyone is [{adj}|a {occupation}]. *4
+a {old_text} describes a universe entirely filled with {anything}. *6
+a {person} designs a [{building}|{thing}] made of {stuff}. [a {animal} goes to live in it.|But a committee decides it should be built out of {thing.s} instead.|After it is built, {he} feels {adj}.|a {occupation} lives inside it.] *8
+a {person} [destroys|eats|exacts revenge upon|forgets|befriends] a {material} {thing}. *15
+a {person} dies while writing a {text} about {anything}. *7
+a {person} [discovers|finds|sees|goes for a walk in a forest and discovers|walks into a forest and discovers] a {plant} made of {anything}. *46
+a {person} [discovers|is reading|is writing] a history of {place} which describes a war against {anything} that took place in {#1000-9999} BC. *11
+a {person} [discovers|finds|is reading|owns] [a letter|a notebook|a treatise|an essay|a lost book|a long lost book|a forgotten book] [by|of] {philosopher} on the subject of {anything}. *51
+a {person} [discovers|finds out] that [{notion}|{celestial}|the letters "{letter}", "{letter}" and "{letter}"] does not exist, and [is relieved|is driven insane|goes mad|is secretly pleased]. *51
+a {person} [discovers|finds out] that [{thing.s}|words|women named Diane] do not exist, and [is relieved|is driven insane|goes mad|is secretly pleased]. *4
+a {person} [discovers|finds out] that {controlled} [is|are] {control_verb} {controller}. *55
+a {person} [discovers|finds out] that {controller} [is|are] controlling {controlled}. *44
+a {person} [discovers|finds out] that {his} [{relative}|{animal}] is [a {thing}|made [from|of|out of] {stuff}|{his} {relative}|{his} imaginary friend|{celestial}|{#2-999} years old|{his} long-lost twin|the universe|{place}|{place} in human form]. *35
+a {person} [discovers|finds out|realises] that {he} does not exist. The only thing that exists is a {size} {material} [{thing}|{building}]. *9
+a {person} dreams about every {event} that has taken place in {place}. *5
+a {person} [dreams of|imagines|hears of] a {thing} that can destroy {anything}, and {quest_end}. *13
+a [{person}|{occupation} in {place}] [dreams of|hatches a plan for] replacing [the {ruler_title}|{celestial}|the world] with a {thing}. *5
+a {occupation} in {place} has [replaced [the {ruler_title}|{celestial}]|substituted the {ruler_title}] with a {thing}. *6
+a {thing} dresses up as a {thing} for Halloween. *7
+a {person} goes to a [costume|fancy dress] party dressed as {anything}. *13
+a {creature} emerges from a [pond|pool|sea|lake]. [Then a {animal} says: "That {thing} belongs to me."|a {occupation} says: "That's a bad omen."|Then tiny {animal.s} begin raining from the sky.] *2
+a {thing} enjoys reading the philosophy of {philosopher}. *11
+a {person} [establishes|has established|sets up|has set up|runs|provides] a {business} {client}. *38
+a {beauty} with {color} eyes is {activity} in a {building}. {He} is thinking about {abstract}. a {creature} is {activity} behind {him}. *4
+a {beauty} with {color} eyes knocks at your door. You answer it, and {he} hands you a {thing}. *6
+a {thing} suddenly falls from the sky in {place}. *11
+a {thing} falls from the sky. {omen} *4
+a {person} falls [hopelessly |]in love with {anything}. *82
+a {person} falls into a {waterbody} filled with {anything}.[| {He} drowns.| Nobody notices.| Nobody misses {him}.| {He} is never seen again.| a {creature} sees it happen.| a {creature} jumps in to [rescue|save] {him}.| a {occupation} tries to save {him}.] *80
+a {person} falls pregnant with {anything}. *14
+a {occupation} in {place} fantasises about {doing} {anything}. *16
+a {person} finds a [{century}|leather-bound|legendary|long lost|medieval|mystical|Renaissance|ancient|handwritten] book containing instructions for building a {building} out of {stuff}. *63
+a {person} finds a {material} word in {place}. *2
+a {occupation} in {place} flies to {place} on {his} lunch break. *14
+a {thing} [[flies|floats] past you|floats in front of you|levitates above you|hovers above a {building}]. {omen} *21
+a {thing} floats into a [{building}|{thing}]. *7
+a {thing} floats on a {waterbody} filled with {liquid}. *18
+a {person} gets married to {anything} inside a {material} {building}.
+a {person} gives birth to [a {material} {thing}|letters of the alphabet|{thing.s}]. *7
+a {thing} grows and grows until it is the size of {place}. *13
+a [{thing}|{person}] has a {thing} instead of a {bodypart}. *12
+a {person} has a [headache|migraine|terrible headache|terrible migraine]. [{He} finds out that there is a {thing} inside {his} {brainpart}.|{He} discovers there is a {thing} inside {his} {brainpart}.|It turns out there is a {thing} inside {his} {brainpart}.|a doctor informs {him} there is a {thing} inside {his} {brainpart}.] *24
+a {person} has a [meeting|conversation] about {anything} that [lasts|continues] for {long_time} years.
+a {person} has a passionate love affair with {anything}. *3
+a {thing} is having a passionate love affair with {anything}. *7
+a {person} has [a rare gift|a sixth sense|an unusual ability|a unique skill]: {He} can [smell {anything}|understand the language of {thing.s}|feel the presence of {thing.s}|sense the presence of {thing.s}]. *40
+a {person} has a recurring dream about being [chased|crushed|eaten|killed] by a [{size} |]{thing}. [Then one day it comes true.|It eventually sends {him} mad.|{He} secretly hopes it comes true.] *10
+a {person} has a recurring dream about {stuff}. *4
+a {person} has [erotic dreams|sexual fantasies] about {anything}. *7
+a {plant} has male pattern baldness. *3
+a {person} has sexual intercourse with [a {text}|a {material} {building}|{book}|{anything}]. *29
+a {thing} has the power to [enable {creature.s} to fly|keep away {mythical.s}|make {occupation.s} [invisible|invincible]|transport you to a {building} in {place}]. *23
+a {person} has trapped a {past_person} inside a {thing}. *4
+a {person} hears a {sound} that sounds like {anything}. *31
+a {person} hears a [church bell ring|grandfather clock strike 12|dog bark]. In that time, {he} lives [another life|a whole other life] as a {past_life}.
+a {person} hears of a {building} located inside a {thing}, and [starts looking for it|immediately sets out to find it|becomes obsessed with finding it|devotes {his} life to finding it|dedicates {his} life to finding it]. *53
+a {person} hears of a [{building}|{thing}] made of {stuff}, and {hear_reaction}. *27
+a {person} hears of a [{building}|Olympic stadium] filled with {thing.s}, and {hear_reaction_them}. *9
+a {person} hears of a [city|{building}] run by {creature.s}, and {hear_reaction_them}. *4
+a {person} hears of a [city|{building}] inside a [{thing}|{landscape}], and [wishes|yearns|wants|plans] to visit it. *6
+a {person} hears of a {tree} that grows [{gem.s}|{text.s}], and [decides to steal them|[yearns|plans] to read them|decides to burn it down]. *6
+a {person} hears of a {waterbody} filled with {liquid}, and [wishes to sail {his} [skiff|ship] across it|decides to drink it]. *7
+a {thing} holds up a jewellery store. It steals [{count}|{#10-20}] {gem.s}, a {gem} and a magic {trinket}. *8
+a {person} invents a better version of {anything}: {better_version} *55
+a {person} invents a board game in which {game_aim}. *10
+a {person} invents a machine that will let {him} have sexual intercourse with {anything}. *4
+a {person} invents a new {discipline} based on the [movement|movements] of {thing.s}. *49
+a {creature} in a {building}. That is all[| I have to say]. *5
+a {thing} is [appointed Dean of Law at Harvard|chosen to be the next CEO of {company}|promoted to the position of editor of the {newspaper}|elected [{office}|mayor of {place}]]. *19
+a {person} is aroused by the thought of {anything}. *3
+a {ruler} is assassinated. The [killer|murderer] [is revealed to be|turns out to be] [a {thing}|{book}|{abstract}|{adj}|{#90-200} years old|a {occupation}]. *19
+a {person} is murdered. The [killer|murderer] [is revealed to be|turns out to be] [a {thing}|{book}|{abstract}|{adj}|{painting}]. *17
+a {person} is being [chased|followed|pursued] by [a {thing}|a {thing} made of {stuff}|a {size} {thing}|{abstract}|a {age} {occupation}|a {occupation} with eyes made of {stuff}][| [on|in|inside] a [{material}|{nationality}|haunted] [{landscape}|{building}]]. *14
+a baby is born in {place} with {painting} painted on its [face|chest|body|skin|forehead]. *14
+a {animal} made of {stuff} is born in {place}. *63
+a giant {animal} made of {thing.s} is born in {place}.
+a creature is born in {place} that is half {creature} and half {creature}. {monster_detail} *6
+a monster is born in {place} with the head of a {creature} and the body of a {creature}. {monster_detail} *4
+a {person} is [brushing {his} hair|brushing {his} teeth|combing {his} pubic hair|checking {app}|chewing gum|whistling|weeping|praying|snoring|getting high|masturbating|singing Cher's "Believe"] [inside|in|on top of] [a [{material} |]{building}|{planet}]. *30
+a {person} is [brushing {his} hair. Suddenly, the hair brush|brushing {his} teeth. Suddenly, the toothbrush|combing {his} hair. Suddenly, the comb|decorating a cake. Suddenly, the cake|driving a car. Suddenly, the car|eating a {food=f}. Suddenly, the {$f}|making a cup of tea. Suddenly, the teacup|pruning a rose bush. Suddenly, the rose bush|putting on a business suit. Suddenly, the business suit|sitting on the toilet. Suddenly, the toilet|tying {his} shoelace. Suddenly, the shoelace|dancing in a nightclub. Suddenly, the nightclub|opening an umbrella. Suddenly, {his} umbrella|fishing for trout. Suddenly, {his} fishing rod|blowing {his} nose. Suddenly {his} nose|flying economy class to {place}. Suddenly, the plane] turns into a {thing}. *25
+a {person} is playing [tennis. Suddenly, {his} tennis racquet|ping-pong. Suddenly, the ping-pong ball|Xbox. Suddenly, the Xbox|chess. Suddenly, the chess board] turns into [a {thing}|{stuff}]. *8
+a {person} is playing basketball. Suddenly the basketball turns into a {thing}, and the hoop turns into a {thing}. *3
+a {person} is [visiting an art gallery. Suddenly, all the paintings|visiting the zoo. Suddenly, all the animals] turn into {thing.s}. *3
+a {person} is [burning|drunk|dripping wet|lost|naked|standing perfectly still|chewing gum|doing nothing at all|dancing|sleeping|snoring|playing chess] [in|inside] [a [{material} |]{building}|the belly of a {animal}|a {size} {thing}]. *30
+a {thing} is [smoking cigarettes|smoking meth|eating cherries|painting|dancing|standing perfectly still] in a {building}. *7
+a {person} is {activity} {where}. *72
+a {person} is climbing up the side of a [{size} |{material} |]{thing}. [{He} takes [{#2-30}|{count}] years to reach the top.|But {he} will never get there.|It has been {his} lifelong ambition.|It has been {his} childhood dream.] *17
+a {person} is committed to [a psychiatric hospital|an asylum] located in a [{thing}|{building}] in {place}. *6
+a {person} is crushed by a [{building}|{thing}] while writing a {text} about {anything}. *3
+a {person} is killed by a [{thing}|hungry {animal}|black hole|thunderstorm] while writing a {text} about {anything}. *6
+a {person} is crying. {His} tears are {thing.s}. *5
+a {person} is injured. {He} bleeds {stuff}. *6
+a {quiet_person} is [cutting up [{food.s}|{fruit.s}]|dancing|hiding|sitting|praying] in a {building}. {He} is thinking about {anything}. [a {creature} is {activity} behind {him}.|There is a {creature} standing right behind {him}.] *36
+a {person} is dancing all night with [{thing.s}|{abstract}]. *4
+a {thing} is {doing} {anything}[| inside a {thing}| in a {material} {building}]. *102
+a {thing} is diagnosed with {disease}. *6
+a {person} is doing nothing at all inside an infinitely large {structure=b}. The {$b} is located in {place}. *2
+a {person} is drinking {drink} [inside an infinitely large ballroom. The ballroom is located in {place}|in a {material} {building}|in the belly of a {animal}|at the bottom of the Marianas Trench]. *2
+a {thing} is eating a {thing}[| in a {building}| in the belly of a {animal}]. *2
+a {person} is eating [a {food}|{food.s}] [in|inside|at the bottom of] a {material} {building}.
+a {occupation} in {place} is famous for {doing} {anything}. *11
+a {thing} is flying [economy class|business class|first class|in a hot-air balloon] to {place}. *10
+a {person} in {place} is {doing} {anything}. *12
+a {person} is found dead in a {building}. Beside the body is a {thing} and a puddle of {liquid}. Can you explain what happened? *11
+a {person} is found dead in a locked room. Next to {him} is a {thing} and a [{personality}|{age}] {creature}. Can you explain what happened? *10
+a {person} is found murdered in a {building}. Beside {him} is a {thing} and a dead {creature}. Can you explain what happened? *10
+Solve this mystery: a {ruler} is found [dead|murdered] in a {building}. Beside {him} is a {thing} and a {thing}. *11
+a {building} is haunted by the ghost of a {past_person}. {ghost_detail} *48
+a {person} is having [a telephone conversation|sexual intercourse] [in|inside] a {material} {building}.
+a {person} is having sexual intercourse with [{creature.s}|{company}|{abstract}].
+a {person} is hiding something unusual in {his} basement: a [{curio_object}|{building}]. *10
+a {person} is hunting [a {thing}|a famous {occupation}|{celestial}] [inside|on] a {material} {building}. *3
+a {person} is imagining a {thing} in {place}. *3
+a {thing} is in a psychiatric hospital in {place}. *7
+a {person} is laughing at the idea of {abstract} inside {planet}.
+a {person} is looking for [a {thing}|{food}] [in a {nationality} {landscape}|inside a {material} {building}|on a {nationality} {landscape}]. *3
+a {building} in {place} is made of {anything}. *35
+a {thing} is magic. It causes anyone who sees it to become a {occupation}. *6
+a {person} is obsessed with collecting {thing.s}. *12
+a {person} is painting a picture of {thing.s}.
+a {person} is playing a game of {game} with {anything}.
+a {person} in {place} is plotting to replace {celestial} with a {thing}. *2
+a {person} is pouring a cup of tea. Out of the teapot comes a {thing}. *4
+a {person} is reading a book about {anything}. Suddenly, the book turns into a {thing}. *3
+a {person} is reading a [poem. The poem|love letter. The love letter|newspaper. The newspaper] turns into a {thing}. *2
+a {person} is reading a {material} {thing} in {place}. *6
+[a {thing}|{notion}] is reading {book}. *12
+a {thing} is reading the Communist Manifesto [in a {building}|on top of a {material} {landscape}].
+a {person} is [remembering|selling] {anything}. *3
+a {person} is researching {philosopher} in a library. Suddenly, the library turns into a {thing}. *3
+a {thing} is [riding a bicycle|walking|travelling] from {place} to [a {material} {building}|{abstract}|the end of the world|a {thing} in {place}|a parallel universe]. *21
+a {giant_thing} is roaming the streets of [a small town in {place}|{place}]. {visitation} *3
+a {person} is sailing a {vessel} to [{historic}|{abstract}|a {thing}|a {material} {landscape}]. *10
+a {nationality} {vessel} is sailing on [a sea|an ocean] [of|made of] {anything}. *14
+a {material} {vessel} is sailing on [a sea|an ocean] [of|made of] {anything}. *7
+a {person} is sent to an asylum located in a {thing} in {place}. *3
+a {person} is sentenced to death by a [{ruler_title}|{supernatural}] for writing a {text} about {anything}. *11
+a {thing} is singing on top of a {material} {landscape}.
+a {person} is talking to [a {occupation} with eyes made of {stuff}|{stuff}] [on a {material} {landscape}|in a {nationality} garden]. *3
+a {thing} is thinking [about|of] {anything} [inside a {thing}|in a {thing}|in {place}]. *2
+a {person} is trying to [kill|murder|poison|strangle] {abstract}.
+a {thing} is used by a {occupation} to live to the age of {#,1000-9900~100}. *3
+a {person} is weeping inside [a {thing}|a little girl's mind|a Persian carpet|an Egyptian mummy|a {landscape}]. *3
+a {creature} is whispering in the ear of {figure}. It says: "{saying}" *8
+a {person} is writing a list of people {he} plans to kill: a {occupation}, a {occupation} and a {occupation}. *14
+a {person} is writing a list of people who will be saved: a {occupation}, a {occupation} and a {occupation}. *14
+a {person} is writing a [list|shopping list]. It has three items: {list_item}, {list_item}, and {list_item}. *16
+a {person} is writing a [list|shopping list]. It has four items: {list_item}, {list_item}, {list_item} and {list_item}. *10
+a {person} is writing [a love letter|love letters] to {anything}. *9
+a {person} is writing [a PhD thesis|an epic poem|an opera|an impossibly complex theory|a sonnet] about {anything}. *12
+a {person} [spends all {his} time|spends {his} whole life|spends [{#2-60}|{count}] [years|months]] writing [a {text}|an impossibly complex theory|an epic poem] about {anything}. *49
+a time traveller jumps from [{century} {place}|the year {#,3000-90000~1000} AD|{historic}] to the present. {He} hands you a {thing} and says: "{saying}" *2
+a {person} keeps an unusual possession in a locked box: [a {thing} covered in {gem.s}|{count} {weather.s}]. *6
+a {creature} kidnaps a {ruler_title}. It demands a ransom of {#,100-9000~100} [{treasure.s}|{thing.s}|flying {animal.s}|Mondays|years]. *6
+a {person} [kills|kisses|poisons|outlives|remembers|sells|paints a picture of|befriends] a {material} {thing}. *16
+a {person} kisses {anything} inside a {material} {building}. *11
+a {quiet_person} knocks at your door. You answer it, and {he} hands you a {curio}. *8
+a {bird} lays an egg. [a {thing} is inside it.|{anything} hatches from it.|Inside the egg is a {ruler_title}.|The egg is a {thing}.|{thing.s} hatch from it.] *36
+a {ruler} secretly leaves {his} palace [at midnight|each night] to have sexual intercourse with {anything}. *13
+a {person} sneaks out of bed [at midnight|every night] to have sexual intercourse with {anything}. *9
+a {person} listens to {song}. In that time, {he} lives [another life|a whole other life|for twelve years] as a {past_life}.
+a {person} listens to a {music_player} that plays [every {noise} ever heard in {place}|the music of {anything}|the sounds of {anything}]. *29
+a {person} looks at {painting} and sees {his} {relative} in the background. *12
+a {person} looks into a [telescope|pair of spectacles|tiny crystal] and sees every {event} that has taken place in {place}. *5
+a {person} makes a fortune trading in {anything}. *9
+a {person} makes a milkshake flavored with {anything}. *8
+a {person} makes a [pie|samosa]. Inside [it |]is {anything}. *12
+a {person} makes a [smoothie out of {fruit.s}, {fruit.s} and {anything}|soup out of {liquid} and {thing.s}]. *11
+a {ruler} makes a speech about {anything} that [lasts|goes on|continues] for {long_time} years. *14
+a {person} makes love to {anything} inside a [haunted|{material}] {building}.
+a {ruler} marries {celestial}. They have one child: a [daughter|son] who is made of {stuff}. *23
+a {ruler} marries a [rainbow|comet|cloud]. They have one child: a [daughter|son] who is made of {anything}.
+a {ruler} marries an enormous {animal}. *2
+a {thing} materializes next to {figure}. [Then tiny {animal.s} begin raining from the sky.|Nearby, a {occupation} is {activity}.] *4
+a {person} meets a {creature} with [{thing.s} instead of {bodypart.s}|a {thing} instead of a {bodypart}]. *4
+a [{person} [meets|sees]|{ruler} tells the story of] a {animal} that is covered in {anything} instead of fur. *5
+a {person} memorises the location of every {thing} in {place}. *9
+a {person} murders a {occupation} with an unusual weapon: [a {thing}|{abstract}|{famous}]. *10
+a {person} opens a shop which sells {anything}. *10
+a {person} {acquire} a [{century} |ancient |medieval |]mirror which [only |]reflects {anything}. *9
+a {person} {acquire} a {device} that allows {him} to [{sense} every [{thing}|{event}|sound|pleasure] in [{place}|the universe]|{sense} everything in {place}|have sexual intercourse with everyone in {place}|marry everyone in {place}|kill everyone in {place}|be everywhere in {place}|climb every {tree} in {place}] at the same time. *48
+a {person} owns a {artwork} which depicts every [{event} [in human history|since the dawn of time|that has ever happened|by a {occupation}|in {place}]|{thing} in {place}]. *54
+a {person} owns a {building} that is filled with {anything}. *15
+a {person} owns a [forgotten|lost|long lost] book of {philosopher} on the subject of {anything}.
+a {person} {acquire} a pair of [binoculars|spectacles] [that|which] let {him} [have sexual intercourse with|sense the presence of|talk to|see|see, hear, smell, touch and taste] {anything}. *16
+a {person} {acquire} a pair of [binoculars|spectacles] [that|which] give {him} complete [control over|understanding of] {anything}. *2
+a {person} {acquire} a pair of [binoculars|spectacles] which let {him} see every [{event}|{thing}] [since the birth of Christ|happening around the world|in {place}]. *11
+a {person} {acquire} a {device} which allows {him} to [destroy {anything}|turn into a {building}|turn everything into {thing.s}|make an infinite quantity of {thing.s}].
+a {person} [destroys|befriends|eats|exacts revenge upon|forgets|kills|kisses|outlives|paints a picture of|poisons|remembers|searches for|sells|takes a photograph of|tickles|worships] a [{material} |{size} |{personality} |]{thing}. *21
+a {ruler} passes a law against {anything}. *32
+a {ruler} passes a law that everyone must [adopt a {animal}|be made of {anything}|be {adj}|become a {occupation}|move to {place}|start whistling|start combing {his} hair]. *3
+a {person} photographs {anything}. *5
+a {person} pisses {anything}. *5
+a {person} [places a curse|puts a hex] on a {occupation!}. It [causes {him} to believe {he} is a {occupation} in {century} {place}|causes {him} to be afraid of {thing.s}|causes {him} to gradually turn into a {thing}|makes {him} think {he} is a {thing}|makes {him} forget every {text} {he} has read|causes {him} to grow an extra {bodypart}]. *14
+a {ruler} plans to [catalogue|destroy|marry|have sexual intercourse with] every {thing} in {place}. *4
+a {person} plants a seed which grows into a {tree} made of {anything}. *12
+a {person} plants a seed. a [{building}|{thing}] grows from it. *14
+a {person} plays a game of {game} with a [{material} |]{thing}. *53
+a {person} plays a tennis match with a {thing}. *6
+a {person} possesses a unique skill: {He} can [smell {anything}|understand the language of {thing.s}|[feel|sense] the presence of {thing.s}]. *20
+a {cook} prepares a turducken made of a {animal}, inside a {animal}, inside a {animal}. *5
+a factory in {place} produces vast quantities of {anything}. *16
+a {person} proposes marriage to {anything}. *14
+a {person} [reads|sees] a [[{text}|love poem|painting|opera] about|painting of] a {thing} that can destroy {anything}, and {quest_end}. *24
+a {person} realises that {controller} [is|are] controlling {controlled}. *24
+a {person} realises that {his} [{relative}|{animal}] is [{his} long-lost twin|made [from|of|out of] {stuff}|{celestial}|a {thing}|{his} {relative}|a {#20-99}-year-old {occupation}|{himself}]. *18
+a {person} realises that {he} is a {thing}. {turn_reaction} *5
+a {person} rebuilds {landmark} out of {thing.s}. *5
+a {person} receives a [christening gift from a {mythical}|strange Christmas gift|strange gift at {his} baby shower|strange gift from {his} {relative}|unusual birthday present from {his} {relative}|unusual gift from {his} {relative}]: {gift} *37
+a {person} receives the memories of {figure}. *3
+a {person} [recites the Lord's Prayer|sneezes|ties {his} shoelace]. In that time, {he} lives a whole other life as a {past_life}.
+a {person} remembers every {event} that has taken place in {place}. *9
+a {thing} rises out of [Lake Baikal|Loch Ness|the Dead Sea|the Thames|the ocean]. [Then a {occupation} appears and says: "That {thing} is my son."|Nearby, a {occupation} is {activity}.|{omen}] *4
+a {cook} roasts a {size} {animal}. *5
+a {person} runs a [clinic for treating {anything}|hospital for {age} {creature.s}]. *2
+a {nationality} {vessel} sails [across|on] [a lake|a sea|an ocean] [of|made of] {anything}. *29
+a {material} {vessel} sails [across|on] [a lake|a sea|an ocean] of {anything}. *12
+a {person} saves up {his} money in order to buy {anything}. *13
+a {creature} says to {figure}: "{saying}" *7
+a {person} searches for a {thing} in a {nationality} garden.
+a {organisation} seeks donations from [{personality} {creature.s}|{abstract}]. *3
+a {person} sees a [birthmark|bloodstain|cloud|constellation|flock of birds|puddle of {liquid}|stain on a carpet] in the shape of a {thing}. *48
+a {person} sees a {bird} with {painting} painted on its wings. *16
+a {person} sees a {creature} with {thing.s} instead of {bodypart.s}. *7
+a {person} sees a {creature} with a {thing} instead of a {bodypart}.
+a {person} sees a {plant} made of {anything}.
+a {person} sees a [{animal} made of {stuff}|{size} {animal}] [on a {material} {landscape}|in a forest in {place}]. *3
+a {person} sees a {occupation} with eyes made of {thing.s} inside a {material} {building}. *2
+a {person} sees an island in the shape of a {thing}. *9
+a {judge} sentences a [criminal|petty criminal|prisoner|political prisoner|serial killer|terrorist|assassin|thief|traitor] to be devoured by [a [{size} {creature}|{cosmic}]|{abstract}]. *11
+a {ruler} sentences a [{thing}|{landscape}|lightning bolt] to death. *12
+a {person} serenades {anything}. *3
+a {person} sets fire to {anything}. *7
+a {person} sets out on a journey to [a {thing} in {place}|a {material} {building}|{abstract}|the {ordinal} century|{historic}]. *10
+a {thing} sinks into a {waterbody} filled with {liquid}. *23
+a {thing} sits on a [haunted |{material} |]{building}. *12
+a {quiet_person} [sits on a swing|smokes a cigarette] in a {building}. {He} is thinking about {anything}. [There is a {creature} standing right behind {him}.|a {creature} is {activity} behind {him}.] *26
+a {thing} sleeps in a [{material} |]{landscape}. *16
+a {person} spends {#2-90} [years|months] writing a {text} about {anything}.
+a {person} spends all {his} spare time making a list of every {event} that has taken place in {place}. *3
+a {person} spends {his} life rewriting [a {text}|{book}]. *24
+a {person} spends {his} life writing a complete history of every {event} that has taken place in {place}. *5
+a {occupation} in {place} spends {his} lunch break {doing} {anything}. *8
+a {person} spends {his} whole life writing [a mathematical treatise|an epic poem|an impossibly complex theory|an opera|a {text}] about {anything}.
+a {person} spends all {his} time writing an impossibly complex theory of {anything}. *8
+a {nationality} theatre director stages a play about {anything} that [lasts|continues|goes on] for {long_time} years. *10
+a {organisation} stands up for the rights of {thing.s}. *3
+a {person} starts a company which sells {anything}. *13
+a {animal} starts talking to you. It says: "{saying}" *5
+a {person} starts to build a replica of {landmark} out of {thing.s=x}, but runs out of {$x}. *7
+a {person} [starts turning|slowly turns|suddenly turns|turns] into a {thing}. {turn_reaction} *34
+a {person} turns into a [{material} |{size} |]{thing}. *4
+a {person} wakes up one day and has turned into a {thing}. {turn_reaction} *6
+a {person} steals {anything} and hides [it|them] inside a [{material} |]{building}. *65
+a {person} [steals|swallows] {anything}. *8
+a {person} switches bodies with a {thing}. *56
+a {person} [takes a photograph of|talks to|tries to forget about] a {material} {thing}. *6
+a {person} talks to {notion}. *6
+a {ruler} tells the story of a [{creature}|{occupation}] with [a {thing}|{thing.s}] instead of [a {bodypart}|{bodypart.s}]. *11
+a stranger tells you that you are a {ruler_title} trapped in a {material} {building}. *2
+a {person} throws a ball in the air and catches it. In that time, {he} lives for {#2-40} years as a {past_life}.
+a {person} throws a surprise party for {anything}. *8
+a {person} turns into every {thing} in {place}. *7
+a {seer} turns over a tarot card with a {thing} on it. '{tarot_reading},' {he} says to you. *56
+a {person} urinates {anything}. *7
+a {giant_thing} [visits|walks the streets of|roams the streets of] [a small town in {place}|{place}]. {visitation} *27
+a {person} vomits {thing.s}.
+a {person} [wakes at midnight every night|wakes up before dawn] to have sexual intercourse with {anything}. *11
+a {person} walks across a speck of dust.
+a {person} walks into a forest and discovers a {plant} made of {anything}.
+a {person} waltzes with {anything} inside a {material} {building}.
+a {person} wants to [buy {anything}|catalogue every {thing} in {place}|destroy every {thing} in {place}|marry every {thing} in {place}|steal every {thing} in {place}]. *14
+a {person} watches {movie}. In that time, {he} lives [another life|for {#2-20} years] as a {past_life}.
+a {person} watches a [movie|tv show] about a {thing} that can destroy {anything}, and {quest_end}. *8
+a {person} watches an episode of [The Simpsons|Friends|Seinfeld]. In that time, {he} lives a whole other life as a sentient {thing}.
+a {thing} whispers to a {occupation}: "[I wish I was a {thing}.|I feel so {adj}.]" *59
+a {creature} whispers to {figure}: "{saying}" *9
+a {person} whispers to {abstract}. *6
+a {person} whistles a song. In that time, {he} lives for [{#2-20}|{count}] years as a {past_life}.
+a {thing} wins a Powerball jackpot of {#2-999} billion dollars. *4
+a {person} [wishes|secretly wishes|yearns|wants|aims|aspires|plans] to [befriend|catalogue|destroy|imprison|steal|buy|marry|have sexual intercourse with|write a poem about] every {thing} in {place}. *26
+a {person} wishes to [destroy|kill|poison|torture|strangle|murder] {abstract}. *12
+a {person} [wishes|secretly wishes|yearns] to have sexual intercourse with {anything}. *5
+a {occupation} in {place} wishes to substitute the [world|{ruler_title}] with a {thing}. *3
+a {person} worships [{anything}|a {material} [{thing}|{building}|map of {place}]]. *4
+a {occupation} in {place} writes a book on how to {do_verb} {anything}. *11
+a {person} writes a [{text}|love poem|sonnet] that is made out of {anything}. *53
+a {person} writes a [PhD thesis|poem] about every {event} that has taken place in {place}. *22
+a {person} writes a poem about {abstract}. *4
+a {person} [writes hundreds of love letters|obsessively writes love letters] to {anything}. *7
+a [{creature}|{occupation}] {activity} in a [{landscape}|{building}]. That is all[| I have to say]. *4
+a {person} belches. In that time, {he} lives for {#2-20} years as a sentient {thing}.
+a [{creature}|{thing}] and a {occupation} are [fighting to the death in a {building} in {place}|getting a divorce|falling out of love|flirting with each other|getting married|fighting over custody of their children]. *17
+a [{creature}|{thing}] and a {occupation} are falling in love. Their parents do not approve. *7
+a {crowd} [invent|devise|plan to create] a [world|parallel universe|universe|alternate universe] where everything is {thing.s}. *23
+a {crowd} imagine a {thing} into existence. *11
+a {crowd} live together inside a [{material} |haunted ]{building}. *3
+a {crowd} [join forces to defeat|do battle against] a {thing}. *8
+a {crowd} come together to worship {anything}. *7
+[a {crowd}|{count} [{crowd_members}|children]] meet once a year [inside a [ruined |]{thing}|in a {material} {building}|on top of a {material} {landscape}] to decide the fate of {fate}. *13
+a [{tree}|{fruit}] carved from a [giant|gigantic] {gem} [grows|is growing] in a {nationality} garden. a {occupation} {garden_reaction}. *4
+a [detective novel|detective story|mystery novel|Hercule Poirot mystery|Sherlock Holmes mystery|Agatha Christie mystery|Edgar Allan Poe story|whodunit|murder mystery] in which the [killer|murderer] [is revealed to be|turns out to be] [a {thing}|{abstract}|{adj}|{painting}|{book}]. *17
+a [fellowship|group|party] of {questers} [are setting out on an adventure|are setting out on a long journey|are going on a quest|are on a secret mission]. Their aim is to {quest_aim}. *26
+{count} {questers} [are setting out on an adventure|are setting out on a long journey|are on a secret mission|are going on a quest]. Their aim is to {quest_aim}. *26
+a safety deposit box in {place} contains {anything}. *14
+a [time traveller|time travelling {occupation}] from [{historic}|ancient [Egypt|Rome|Greece|Sparta]] appears before you. {He} [gives|hands] you a {thing} and says: "{saying}"
+a [time travelling {occupation}|time traveller] from {century} {place} appears before you. {He} hands you a {thing} and says: "{saying}" *2
+a {person} can't stop thinking about {anything}. *7
+{thing.s} are reading {book}.
+{when} a {giant_thing} rises from [the [Atlantic|Pacific|Indian|Arctic] Ocean|the [Mediterranean|Red|Black] Sea|Lake Baikal|a {landscape}]. *7
+{when} a [poem|sentence|message|inscription] [appears above a {nationality} {building}|is written in the sky in [{thing.s}|{weather.s}|flying {animal.s}]|appears in the sky above {place}]. It reads: "{saying}" *32
+{when} a [message|sentence|poem|inscription] is etched into a {gem} belonging to a {nationality} [{ruler_title}|{supernatural}]. It reads: "{saying}" *14
+{when} a [inscription|sentence|poem] is inscribed on a {material} [cylinder|disc|tablet]. It reads: "{saying}" *11
+{when} a {person} receives the memories of {figure}. *7
+{when} all the clocks stop, and a {thing} appears in the sky. *8
+{when} all the {thing.s} in {place} suddenly vanish. *6
+{when} {place} [sinks into a {waterbody}|is flooded with {liquid}]. *15
+{when} every {thing} in [the world|{place}] is replaced by {thing.s}. *10
+{when} [every man and woman in {place} is|all the children in {place} are] replaced by {thing.s}. *5
+{when} giant {creature.s} invade {place}. *7
+{when} miniature {animal.s} roam the streets of {place}. *7
+{when} all the {thing.s} in {place} start walking around. *7
+{when} the Sun and the Moon are replaced by {thing.s}. *3
+{when} {abstract} is replaced by {thing.s}. *2
+{when} the planets are replaced by {animal.s}. *2
+{when} you suddenly become as wise as {philosopher}. *6
+By climbing to the top of a {thing}, you can reach {other_world}. {other_world_detail} *7
+By [eating|touching] a {thing}, you can reach {other_world}. {other_world_detail} *21
+By [entering a {building}|touching a particular {thing}] [in|located in] {place}, you can reach {other_world}. {other_world_detail} *16
+By [concentrating on|concentrating very hard on|focusing on|imagining|looking at|thinking of] [a {thing}|{abstract}], a {person} is able to [create {abstract}|summon forth a {mythical}|kill a {occupation} in {place}|bring a {thing} into existence|destroy {celestial}|turn into a [{animal}|{bird}]|make {stuff} out of thin air]. *43
+By [concentrating on|concentrating very hard on|focusing on|looking at|thinking of] a {thing}, a {person} is able to turn into a {animal}. Then {he} flies to {place}. *7
+By [imagining|looking at] a {thing}, a {person} can turn {gem.s} into {gem.s}. *3
+{notion} would like to add you to its professional network on LinkedIn. *3
+{notion} is [watching YouTube|pregnant|currently living in {place}|hungover after drinking {drink} all [night|afternoon]|secretly an alcoholic|mad as hell|feeling extremely ordinary today|feeling {adj} today|retiring at the end of the month|on vacation in {place}|currently out of the office|finally moving out of home|in a relationship with {anything}|feeling {adj}|in love with {anything}|celebrating its birthday|playing a game of {game}|has caught a cold|watching gay porn|getting married|hungover after drinking gin and tonics all night]. *40
+{famous} is getting married.
+Every {occupation} in {place} is [{adj}|all alone|{activity}|turning into {thing.s}|a {occupation}|falling in love with {thing.s}|having a passionate love affair with {animal.s}|eating a {food}|drinking cocktails|destroying {animal.s}|swallowing {animal.s}]. *48
+Every day, a {occupation} in {place} turns into a {building} during {his} lunch break. *10
+Every day, a {person} starts to look more and more like {figure}. *9
+Everything is getting married.
+{thing.s}, {thing.s} and a {thing}. That is all[| I have to say]. *7
+{company} is developing a [{size} machine made of {stuff}|{thing}] that can destroy {anything}. *3
+{company} is researching how to turn people into {thing.s}. *3
+{company} has discovered a way to create {abstract}. *3
+If you pay a {mythical} {#,1000-9000~100} {thing.s}, it will let you destroy [a {thing}|a universe|a galaxy|a parallel universe]. *6
+If you pay a {mythical} in {place} the sum of {#,1000-9000~100} dollars, it will destroy [the universe|humanity|the world's children|{destroyable}]. *11
+In a {material} {landscape} there is a {material} {thing}. *11
+In {place} is a {thing} whose [heart|every page|every leaf|every brick] is a {thing}. *20
+In {place} is a [beach where every grain of sand|desert in which every grain of sand|lake in which every drop of water|forest where every tree|alphabet in which every letter] is a {thing}. *30
+In {place} there is a {flower} that [smells like {thing.s}|smells like {stuff}|is the colour of {stuff}]. *24
+In {place} there is a {flower} which has petals in the shape of [{thing.s}|{notion}]. *13
+In {place} there is a {flower} with the power to create {anything}. *17
+In {place} there is a {thing} which is [driving the kids to soccer practice|reading {book}|reading {philosopher}|reading a newspaper|weeping|singing|wearing a {clothing}|trapped inside a {thing}|in love with a {thing}|kissing a {occupation}|buying a used car|listening to a [{composer} symphony|violin concerto|{composer} opera about [a {thing}|{abstract}]]|writing a {text} about {thing.s}|getting married in a {color} [church|crypt]|getting married to a {mythical}]. *81
+In {place} there is a {thing} which [likes eating {food.s}|likes to drink {drink}|enjoys playing a game of {game}|works as a {occupation}|used to be a {nationality} {ruler_title}]. *27
+In {place} there is a [{size}|gigantic|huge|enormous] {building}. a {ruler_title} is inside it. *13
+In {place} there is a [{text}|living dictionary|living book|{building}|{thing}] that is made of {occupation.s}. *21
+In {place} there is a {thing} that is made of {thing.s}. *11
+In {place} there is a {gem} with a [{nationality}|Viking] {animal} trapped inside it. *3
+In {place} there is a famous ballet company of dancing {thing.s}. *5
+In {place} there is a {creature} with [{thing.s} instead of {bodypart.s}|a {thing} instead of a {bodypart}]. *9
+In {place} there is a {animal} that is covered in {anything} instead of fur. *2
+In {place} is a {occupation} who has [{#100-999} {bodypart.s}|a {material} {bodypart}|a {thing} instead of a {bodypart}]. *15
+In {place} there is a {occupation} who has [{#100-999} {bodypart.s}|a {material} {bodypart}|a {thing} instead of a {bodypart}]. *8
+In {place} is a {animal} who swallowed a [{building}|{thing}]. *5
+In {place} is a {building} carved out of a {thing}. *4
+In {place}, a {occupation} is building an exact copy of {landmark} out of {stuff}. *9
+In {place} there is a {animal} as big as {place}. *2
+In {place}, {thing.s} start raining from the sky. a {creature} is responsible. *14
+In {place}, {#2-99} {creature.s} are [{activity}|thinking about [a {thing}|{anything}]|feeling {adj}|being tucked into bed|attending a conference|checking Facebook]. *11
+Just before sunrise [all the clocks stop, and a {thing} appears in the sky|{place} is flooded with {liquid}|{place} sinks into an ocean].
+Last night I dreamt about a {creature} [{activity} |]in a {building}. *7
+Last night I dreamt about {thing.s}, {bodypart.s} and a {thing}. *3
+Last night I dreamt about {thing.s} and {thing.s}. *8
+Last night I dreamt about {bodypart.s} and {bodypart.s}.
+{album} is in a relationship with {fictional}.
+{company} is researching how to generate feelings of {emotion}. *6
+{company} has found a new way to create {emotion}. *3
+{thing.s} and {thing.s}. That is all I have to say. *2
+[{count} [children|{occupation.s}]|a {occupation} and a {occupation}] play a game in which {game_aim}. *21
+{count} {crowd_members} [plan to create|devise|invent] a [world|universe|parallel universe|alternate universe] where everything is {thing.s}. *41
+{count} {crowd_members} imagine a {thing} into existence. *25
+{count} {crowd_members} [do battle against|join forces to defeat] a {thing}. *12
+{count} {crowd_members} come together to worship {notion}. *6
+{count} {crowd_members} live together inside a {size} {thing}. *4
+{when} all [the {thing.s} in {place}|the world's {animal.s}|the stars|humans on earth] are replaced by {stuff}. *7
+{when} a [message|poem|sentence] [appears in the sky above {place}|is written in the sky in {thing.s}|appears above a {nationality} {building}]. It reads: "{saying}"
+{when} a giant mechanical {animal} rises from the [Red Sea|Atlantic Ocean|Black Sea]. *2
+One night every [girl|boy|man|woman] in {place} is replaced by {thing.s}.
+One night {place} sinks into a lake.
+{notion} has [deleted Facebook|caught a cold|been drinking {drink} all afternoon]. *4
+{notion} has a boyfriend. The boyfriend is {notion}. *3
+{notion} has a girlfriend. The girlfriend is {notion}. *2
+{abstract} is playing a game of {game}.
+{abstract} is in love with {anything}.
+{abstract} is celebrating its birthday.
+{notion} is giving birth to a baby: {abstract}. *3
+Solve this mystery: a {person} is found [dead|murdered] in a {building}. Beside {him} is a {thing} and a {thing}. *12
+Solve this riddle: {riddle} *15
+The {bodypart} of {figure} appears before you. *8
+The body of a {occupation} is found in a {building}. Next to it is a {thing} and a broken {thing}. Can you explain what happened? *11
+The [fate|life] of a {occupation} depends on one particular {thing}. *8
+The ghost of a {occupation} [is roaming the streets of|is visiting|visits|walks the streets of|roams the streets of] [a small town in {place}|{place}]. {visitation} *10
+[{celestial_body}|a [comet|star|rainbow|planet]] is {activity} in a {building}. *17
+There is a [{century}|medieval|{#1000-5000~1000}-year-old] {nationality} prophecy that you will {prophecy}. *40
+There is an ancient {nationality} prophecy that you will {prophecy}. *11
+There is a [{personality} |{#18-99}-year-old |]drug dealer in {place} who can get you high on {stuff}. *9
+There is a {thing} in {place} that is infinitely [long|large|beautiful]. *27
+There is a {thing} in {place} that feels {adj}. *29
+There is a {thing} in {place} that is {#2-99} times [sexier|prettier|braver|wiser|smarter|more [beautiful|imaginative|interesting|depressed]] than you. *16
+There is a {occupation} in {place} who has [{#100-999} {bodypart.s}|a {material} {bodypart}]. *8
+There is a {occupation} in {place} with a {thing} instead of a {bodypart}. *12
+There is a creature in {place} that is half {creature} and half {creature}. {monster_detail} *4
+There is a monster in {place} with the head of a {creature} and the body of a {creature}. {monster_detail} *4
+There is a [cyclone|hurricane] in {place}. It is made of {thing.s}. *12
+There is a [gay sauna|nightclub] in {place}. Everyone who goes there is a {thing}. *6
+There is a [hailstorm|snowstorm|storm|typhoon|tornado|tsunami|volcano] in {place}. It [hails|snows|rains|sucks up|is full of|spews out] {stuff}. *43
+There is a hospital in {place} for sick {thing.s}. *6
+There is a library in {place} where you can borrow {thing.s} instead of books. *13
+There is a massage parlor in {place} where you can have sex with {thing.s}. *6
+There is a strip club in {place} where {thing.s} take their clothes off. *9
+There is an ATM in {place} where you can withdraw {thing.s}. *8
+There is a supermarket in {place}. Instead of groceries, it sells {thing.s}. *3
+There is a video game developer in {place} that employs {thing.s}. *7
+There is a thunderstorm in {place}. But instead of bolts of lightning, there are bolts of {thing.s}. *8
+There is a storm in {place}, but instead of water, it rains {thing.s}. *2
+There is a [{nationality} |]reality TV show in which {game_aim}. *12
+There is a secret department in {company} that [has discovered a way to create {abstract}|is researching how to turn people into {thing.s}|has found a new way to create {emotion}]. *10
+Tonight you will dream about a {creature} [{activity} |]in a [{building}|{landscape}|{thing}]. *7
+Tonight you will dream about {thing.s} and {thing.s}. *8
+Tonight you will dream about {thing.s}, {bodypart.s} and a {thing}. *3
+Tonight you will dream of a {thing=a}. Inside the {$a} is a {thing=b}. Inside the {$b} is {dream_core}. *21
+Tonight, a {visitor_kind} will appear and give you {gift_abstract}. *15
+{celestial_body} is thinking about a {tree} in a {building}.
+You are convicted of the crime of killing a {thing}. *7
+You are imprisoned in a {size} {material} {building}. *9
+You are imprisoned in a {thing} for the crime of stealing {anything}. *5
+You are locked away in the heart of a [{nationality} |{century} |][{occupation}|{ruler_title}]. *7
+You are locked away inside a [{landscape}|{thing}]. *4
+You are spirited away to {place}. There you start a new life as a {occupation}. *8
+You are standing in a {material} [{landscape}|city]. {surreal_end} *9
+You are transported to {surreal_place}. {surreal_end} *16
+You are walking through {surreal_place}. {surreal_end} *15
+You [discover|find out|suddenly realise|wake up and realise] that you are [a {thing}|made of {stuff}|actually a {thing}|a {thing} in human form|a {ruler_title} in an ancient {nationality} city|a {occupation} in a {century} {nationality} city]. *34
+You [discover|find out|suddenly realise|wake up and realise] that you can control the {bodypart} of a [{ruler_title}|{occupation}]. *9
+You read in a [{century}|medieval] book that you are [a {thing}|actually a {thing}|made of {stuff}|a {occupation} trapped in a {material} {building}]. *6
+You receive the memories of {figure}. *7
+You suddenly turn into {place}. *9
+You wake up and realize you have turned into {figure}. *9
+You wake up in {surreal_place}. {surreal_end} *22
+You will dream of a {thing=a} tonight. [Just before you wake up, the|The] {$a} will {dream_verb} you. *26
+[Your father|Your mother|A stranger] tells you that you [are|are actually] [a {thing}|a {thing} in human form|made of {stuff}|a {occupation} in [an ancient {nationality} city|a {century} {nationality} city]]. *22
+[Your father|Your mother|A stranger] tells you that you can control the {bodypart} of a [{ruler_title}|{occupation}]. *3
+{abstract} is stranded on a desert island. *4
+
+a {person} is writing an impossibly complex theory of {anything}. *6
+a {person} hugs {anything}. *3
+{company} is {activity} in {place}. *2
+a {person} is giving birth to {anything}.
+a {person} is writing a [list|shopping list]. It has three items: {list_item}, {list_item} and {list_item}. *7
+By using this {device}, you can reach {other_world}. {other_world_detail} *8
+a {person} spends {his} life writing a {text} about {anything}. *5
+a {person} looks at [a [{size} |]{thing}|{anything}]. *4
+a {person} {acquire} a {device} that gives {him} complete understanding of {anything}.
+a {person} {acquire} a {device} [that|which] allows {him} to [destroy {anything}|become a {building}|turn into a {thing}]. *8
+
+a {person} [dances|waltzes] with a {occupation} with eyes made of {stuff} in a {nationality} garden. *3
+a {person} [dances|waltzes|dines|gets drunk] with a {size} {animal}[| in a {nationality} garden]. *3
+a {person} [poisons|kisses|kills|takes a photograph of] {anything}. *5
+a {person} finds out the price of {abstract}. *4
+a {person} searches for [{anything} in a forest in {place}|a {tree} on a {material} {landscape}]. *3
+a {person} owns a {material} {building} in {place}. *2
+a {person} is looking at a {thing} in {place}. *2
+a {thing} allows you to understand the language of {animal.s}. *3
+In {place}, [{#2-99}|{count}] {creature.s} have come together for a meeting about {anything}. *2
+a {person} hears of a {building} inside a {thing}, and {quest_end}.
+a brilliant architect designs a {building} made of {stuff}. But the funding is cut, and it is never built.

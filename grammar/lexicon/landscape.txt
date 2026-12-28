@@ -1,0 +1,24 @@
+beach
+cave
+coral reef
+cornfield
+desert
+desert island
+forest
+glacier
+iceberg
+island
+jungle
+lake
+meadow
+mountain
+mountain range
+ocean
+pine forest
+rainforest
+river
+swamp
+tropical island
+volcano
+waterfall
+wheat field

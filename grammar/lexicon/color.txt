@@ -1,0 +1,11 @@
+blue
+crimson
+grey
+mauve
+orange
+purple
+scarlet
+silver
+teal
+violet
+yellow

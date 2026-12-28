@@ -1,0 +1,32 @@
+apple
+apricot
+banana
+blueberry / blueberries
+carrot
+cherry / cherries
+cucumber
+custard apple
+eggplant
+fig
+kiwifruit
+lemon
+lime
+mango
+mulberry / mulberries
+nectarine
+orange
+papaya
+peach
+pear
+persimmon
+pineapple
+plum
+pomegranate
+quince
+radish / radishes
+strawberry / strawberries
+sweet potato
+tamarind
+tangerine
+watermelon
+zucchini

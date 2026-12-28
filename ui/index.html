@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magic Realism Bot</title>
+<meta name="claude:search" content="A small generator that writes magic-realist micro-stories in the style of the Magic Realism Bot Twitter account. Pick how many to make, optionally type a seed, and press Generate to get a feed of tweet-sized stories, each with a character count and a Copy button. Deep green header with yellow butterflies over a white timeline of tweets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e1411);--ink:light-dark(#141a16,#eef3ee);--muted:light-dark(#56625a,#9faea4);
+  --line:light-dark(#e2e8e3,#26322c);--band:light-dark(#0d4a37,#0a2e23);--band-ink:#fff8e3;--sun:#f7c948;--sun-ink:#1d1606;
+  --green:light-dark(#0d6b4f,#6fd3a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{background:var(--band);color:var(--band-ink)}
+.wrap{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+h1{font:600 clamp(34px,6vw,52px)/1.05 Fraunces,Georgia,serif;margin:0 0 12px}
+header p{margin:0 0 20px;max-width:34em;opacity:.92}
+header a{color:var(--sun)}
+form{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+label,.lbl{font-size:14px;font-weight:600;display:block;margin-bottom:6px}
+.seg{display:flex;background:rgb(255 255 255/.1);border-radius:999px;padding:4px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{margin:0;min-width:52px;height:44px;display:grid;place-items:center;border-radius:999px;cursor:pointer;font-size:16px}
+.seg input:checked+label{background:var(--band-ink);color:var(--band)}
+.seg input:focus-visible+label{outline:3px solid var(--sun);outline-offset:2px}
+#seed{height:52px;width:9em;font:16px Figtree,system-ui,sans-serif;border-radius:999px;border:0;padding:0 16px;background:rgb(255 255 255/.14);color:var(--band-ink)}
+#seed::placeholder{color:rgb(255 248 227/.6)}
+button{font:700 16px Figtree,system-ui,sans-serif;height:44px;padding:0 22px;border-radius:999px;border:0;cursor:pointer}
+#go{background:var(--sun);color:var(--sun-ink);height:52px}
+#go:disabled{opacity:.6;cursor:wait}
+button:focus-visible,#seed:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.flock{width:100%;height:auto;max-height:260px}
+.flock use{fill:var(--sun)}
+@media(prefers-reduced-motion:no-preference){.flock g{animation:drift 7s ease-in-out infinite alternate}.flock g:nth-child(2n){animation-duration:9s}}
+@keyframes drift{to{transform:translate(6px,-10px)}}
+main{max-width:680px;margin:0 auto}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.bar p{margin:0;color:var(--muted);font-size:14px}
+.ghost{background:transparent;color:var(--green);border:2px solid var(--line)}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+@media(prefers-reduced-motion:no-preference){li{animation:in .35s ease-out both}}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.av{width:48px;height:48px;border-radius:50%;background:var(--band)}
+.av use{fill:var(--sun)}
+.who{margin:0;font-size:15px}.who span{color:var(--muted)}
+.txt{margin:2px 0 8px;font-size:clamp(17px,2.2vw,19px);line-height:1.45}
+.meta{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:14px;margin:0}
+.meta button{height:44px;padding:0 14px}
+.note{color:var(--muted);font-size:14px;margin-top:20px}
+.status{padding:24px 0;color:var(--muted)}
+@media(max-width:640px){.wrap{grid-template-columns:minmax(0,1fr)}.flock{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bf" viewBox="-24 -20 48 40">
+    <path d="M-1 -2C-8-18-22-18-21-8-20 0-9 1-1 0Z"/>
+    <path d="M1 -2C8-18 22-18 21-8 20 0 9 1 1 0Z"/>
+    <path d="M-1 1C-10 3-16 12-11 16-6 19-2 10-1 4Z" opacity=".85"/>
+    <path d="M1 1C10 3 16 12 11 16 6 19 2 10 1 4Z" opacity=".85"/>
+    <rect x="-1.2" y="-8" width="2.4" height="18" rx="1.2" opacity=".7"/>
+  </symbol>
+</svg>
+
+<header class="band">
+  <div class="wrap">
+    <div>
+      <h1>Magic Realism Bot</h1>
+      <p>Tweet-sized stories from a reconstruction of the template generator behind
+        <a href="https://twitter.com/MagicRealismBot">@MagicRealismBot</a>, by Chris and Ali Rodley. It runs entirely in your browser.</p>
+      <form id="controls">
+        <div>
+          <span id="count-label" class="lbl">How many</span>
+          <div class="seg" role="radiogroup" aria-labelledby="count-label">
+            <input type="radio" name="count" id="c5" value="5"><label for="c5">5</label>
+            <input type="radio" name="count" id="c10" value="10" checked><label for="c10">10</label>
+            <input type="radio" name="count" id="c20" value="20"><label for="c20">20</label>
+          </div>
+        </div>
+        <div>
+          <label for="seed">Seed (optional)</label>
+          <input id="seed" name="seed" autocomplete="off" placeholder="random">
+        </div>
+        <button id="go" type="submit" disabled>Generate</button>
+      </form>
+    </div>
+    <svg class="flock" viewBox="0 0 400 260" aria-hidden="true">
+      <g><use href="#bf" x="40" y="150" width="70" height="58" transform="rotate(-18 75 179)"/></g>
+      <g><use href="#bf" x="150" y="40" width="96" height="80" transform="rotate(12 198 80)"/></g>
+      <g><use href="#bf" x="290" y="120" width="60" height="50" transform="rotate(-8 320 145)"/></g>
+      <g><use href="#bf" x="230" y="190" width="44" height="36" transform="rotate(20 252 208)"/></g>
+      <g><use href="#bf" x="110" y="10" width="34" height="28" transform="rotate(-25 127 24)"/></g>
+      <g><use href="#bf" x="340" y="20" width="40" height="34" transform="rotate(15 360 37)"/></g>
+    </svg>
+  </div>
+</header>
+
+<main class="band">
+  <div class="bar">
+    <p id="summary">Loading the grammar…</p>
+    <button id="copy-all" class="ghost" type="button" hidden>Copy all</button>
+  </div>
+  <ol id="feed" aria-live="polite"></ol>
+  <p class="note">The same seed always gives the same batch on this page. Seeds don't match the Python command line, which uses a different random generator.</p>
+</main>
+
+<script type="module">
+import { load, seededRandom } from "./mrbot.js";
+{
+  const $ = (id) => document.getElementById(id);
+  const feed = $("feed"), go = $("go"), seed = $("seed"), summary = $("summary"), copyAll = $("copy-all");
+  const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  let grammar = null, tweets = [];
+
+  const count = () => +document.querySelector("input[name=count]:checked").value;
+  const avatar = '<svg class="av" viewBox="-30 -30 60 60" aria-hidden="true"><use href="#bf" x="-20" y="-17" width="40" height="34"/></svg>';
+
+  function render() {
+    feed.innerHTML = tweets.map((t, i) => `<li>${avatar}<div>
+      <p class="who"><b>Magic Realism Bot</b> <span>@MagicRealismBot</span></p>
+      <p class="txt">${esc(t)}</p>
+      <p class="meta"><span>${t.length} / 140</span><button type="button" class="ghost" data-i="${i}">Copy</button></p>
+    </div></li>`).join("");
+    const s = seed.value.trim();
+    summary.textContent = `${tweets.length} stories${s ? ` from seed “${s}”` : ""}`;
+    copyAll.hidden = !tweets.length;
+  }
+
+  function generate() {
+    const s = seed.value.trim();
+    const rng = s ? seededRandom(s) : Math.random;
+    tweets = Array.from({ length: count() }, () => grammar.generate(rng));
+    render();
+  }
+
+  async function copy(text, button) {
+    const label = button.textContent;
+    try { await navigator.clipboard.writeText(text); button.textContent = "Copied"; }
+    catch { button.textContent = "Copy blocked: select the text"; }
+    setTimeout(() => (button.textContent = label), 1600);
+  }
+
+  $("controls").addEventListener("submit", (e) => { e.preventDefault(); if (grammar) generate(); });
+  feed.addEventListener("click", (e) => { const b = e.target.closest("button[data-i]"); if (b) copy(tweets[+b.dataset.i], b); });
+  copyAll.addEventListener("click", () => copy(tweets.join("\n\n"), copyAll));
+  addEventListener("claude:export", (e) => e.detail.setRows("#feed", tweets.map((t) => ({ Tweet: t }))));
+
+  async function start(saved = {}) {
+    if (saved.count) { const r = $("c" + saved.count); if (r) r.checked = true; }
+    if (typeof saved.seed === "string") seed.value = saved.seed;
+    try {
+      const base = (await fetch("grammar/templates.txt")).ok ? "grammar/" : "../grammar/";
+      grammar = await load(async (path) => {
+        const res = await fetch(base + path);
+        if (!res.ok) throw new Error(`could not load ${path}`);
+        return res.text();
+      }, (done, total) => (summary.textContent = `Loading word lists… ${done} of ${total}`));
+    } catch (err) {
+      summary.textContent = `The grammar didn't load: ${err.message}`;
+      return;
+    }
+    go.disabled = false;
+    if (Array.isArray(saved.tweets) && saved.tweets.length) { tweets = saved.tweets; render(); }
+    else generate();
+  }
+
+  window.claude?.hot?.snapshot(() => ({ tweets, count: count(), seed: seed.value }));
+  window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data ?? {});
+}
+</script>
+</body>
+</html>

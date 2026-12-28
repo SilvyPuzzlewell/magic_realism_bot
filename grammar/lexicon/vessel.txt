@@ -1,0 +1,19 @@
+aircraft carrier
+battle cruiser
+battleship
+boat
+cruise ship
+dinghy
+dreadnought
+ferry
+ocean liner
+quinquireme
+rowboat
+ship
+skiff
+steamboat
+steamship
+submarine
+tugboat
+warship
+yacht

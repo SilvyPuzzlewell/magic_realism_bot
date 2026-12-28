@@ -1,0 +1,104 @@
+albatross
+alligator
+axolotl
+bat
+bear
+bed bug
+bluebird
+bumble bee
+bunny
+butterfly
+camel
+cat
+caterpillar
+chameleon
+chimpanzee
+cobra
+cockroach
+crocodile
+dingo / dingoes
+dinosaur
+dodo
+dog
+dolphin
+dragonfly
+duck
+eagle
+eel
+elephant
+emu
+firefly
+flamingo
+flea
+fox
+frog
+Galapagos tortoise
+giant clam
+giant squid
+giraffe
+goose
+gorilla
+heron
+hippopotamus
+horse
+hummingbird
+kangaroo
+kitten
+koala
+leopard
+lion
+lioness
+lizard
+lobster
+locust
+macaw
+magpie
+meerkat
+monkey
+mosquito
+moth
+octopus
+orangutan
+ostrich
+owl
+oyster
+panda bear
+panther
+parrot
+peacock
+pigeon
+piglet
+polar bear
+praying mantis
+pterodactyl
+puppy
+rabbit
+rattlesnake
+raven
+reindeer
+rhinoceros
+robin
+salamander
+scorpion
+sea serpent
+sea snake
+seahorse
+shark
+Siamese cat
+skylark
+snail
+snake
+spider
+swan
+tadpole
+tiger
+tortoise
+tunafish
+turtle
+vulture
+walrus
+wasp
+whale
+wolf
+woolly mammoth
+zebra

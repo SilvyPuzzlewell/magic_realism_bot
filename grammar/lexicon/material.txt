@@ -1,0 +1,27 @@
+bronze
+ceramic
+chocolate
+clockwork
+copper
+crystal
+diamond
+emerald
+frozen
+glass
+golden
+haunted
+invisible
+ivory
+jade
+magical
+marble
+mechanical
+obsidian
+pine
+platinum
+porcelain
+silk
+silver
+stained glass
+terracotta
+wooden

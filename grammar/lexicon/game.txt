@@ -1,0 +1,13 @@
+backgammon
+badminton
+cards
+charades
+checkers
+chess
+dominoes
+marbles
+Monopoly
+poker
+rock, paper, scissors
+Scrabble
+tic-tac-toe
