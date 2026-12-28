@@ -1,0 +1,22 @@
+name: Post to Bluesky
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"  # off the hour, when GitHub's scheduler is less busy
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: post
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/post_bluesky.py --post
+        env:
+          BLUESKY_HANDLE: magicrealismbot.bsky.social
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
