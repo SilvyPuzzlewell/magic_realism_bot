@@ -104,7 +104,7 @@ python3 tools/post_bluesky.py --post
 
 Bluesky requires fan accounts to say so in both the display name and the bio.
 
-`.github/workflows/post.yml` posts every two hours once the repository is on GitHub with a
+`.github/workflows/post.yml` posts every four hours once the repository is on GitHub with a
 `BLUESKY_APP_PASSWORD` secret. The "Run workflow" button on the Actions tab posts one straight away.
 
 **Browser UI.** `ui/` holds a small page and `ui/mrbot.js`, a JavaScript port of the engine that

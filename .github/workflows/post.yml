@@ -2,7 +2,7 @@ name: Post to Bluesky
 
 on:
   schedule:
-    - cron: "17 */2 * * *"  # off the hour, when GitHub's scheduler is less busy
+    - cron: "17 */4 * * *"  # off the hour, when GitHub's scheduler is less busy
   workflow_dispatch:
 
 permissions:
