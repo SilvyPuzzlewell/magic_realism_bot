@@ -4,7 +4,7 @@ import pytest
 
 from mrbot import load
 from mrbot.cleanup import clean
-from mrbot.grammar import Grammar
+from mrbot.grammar import Grammar, GrammarError
 from mrbot.inflect import pluralize
 
 
@@ -62,6 +62,31 @@ def test_saved_values_are_recalled_verbatim(tmp_path):
     g = make_grammar(tmp_path, "out of {pet.s=x}, but runs out of {$x}.\n", pet="goose\nswan\n")
     first, second = g.generate(random.Random(1)).rstrip(".").split(", but runs out of ")
     assert first == f"Out of {second}"
+
+
+@pytest.mark.parametrize("tweet, refused", [
+    ("A little girl gets married to a hotel.", True),
+    ("A 17-year-old judge is flirting with a cloud.", True),
+    ("An 18-year-old judge is flirting with a cloud.", False),
+    ("A little girl tickles a cloud.", False),
+    ("A king marries a comet. They have one child: a daughter who is made of snow.", False),
+])
+def test_romance_and_minors_are_kept_apart(tweet, refused):
+    assert load().forbidden(tweet) is refused
+
+
+def test_forbidden_combinations_are_rolled_again(tmp_path):
+    (tmp_path / "never_together.txt").write_text("young = child | teen\nromance = kiss\n  | marr\n")
+    g = make_grammar(tmp_path, "a {who} [kisses|marries|sees] a cloud.\n", who="child\nking\n")
+    tweets = {g.generate(random.Random(seed)) for seed in range(100)}
+    assert tweets == {"A child sees a cloud.", "A king sees a cloud.",
+                      "A king kisses a cloud.", "A king marries a cloud."}
+
+
+def test_nothing_is_returned_when_every_tweet_is_forbidden(tmp_path):
+    (tmp_path / "never_together.txt").write_text("young = child\nromance = kiss\n")
+    with pytest.raises(GrammarError):
+        make_grammar(tmp_path, "a child kisses a cloud.\n").generate(random.Random(0))
 
 
 def test_real_grammar_is_complete_and_tweets_are_clean():

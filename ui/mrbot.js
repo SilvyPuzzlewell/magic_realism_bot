@@ -99,6 +99,11 @@ function parseLexicon(text) {
   return entries;
 }
 
+function parseNeverTogether(text) {
+  const groups = lines(text).join(" ").split(/(?:^|\s+)\w+ = /).slice(1);
+  return groups.map((group) => new RegExp(group.split(/\s+\|\s+/).join("|"), "i"));
+}
+
 function slotNames(seq, out = new Set()) {
   for (const n of seq) {
     if (n.t === "slot") out.add(n.name);
@@ -213,18 +218,25 @@ function head(seq) {
 }
 
 export class Grammar {
-  constructor(templates, rules, lexicon) {
-    Object.assign(this, { templates, rules, lexicon });
+  constructor(templates, rules, lexicon, neverTogether = []) {
+    Object.assign(this, { templates, rules, lexicon, neverTogether });
+  }
+
+  forbidden(text) {
+    return this.neverTogether.length > 0 && this.neverTogether.every((rx) => rx.test(text));
   }
 
   generate(rng = Math.random, maxLen = 140, attempts = 50) {
-    let text = "";
+    let tooLong = null;
     for (let i = 0; i < attempts; i++) {
       const ctx = { rng, gender: null, vars: {}, depth: 0 };
-      text = clean(this.seq(pickWeighted(rng, this.templates).seq, ctx, false));
-      if (text.length <= maxLen) break;
+      const text = clean(this.seq(pickWeighted(rng, this.templates).seq, ctx, false));
+      if (this.forbidden(text)) continue;
+      if (text.length <= maxLen) return text;
+      tooLong = text;
     }
-    return text;
+    if (tooLong === null) throw new Error(`every one of ${attempts} attempts was forbidden`);
+    return tooLong;
   }
 
   seq(seq, ctx, plural) {
@@ -282,7 +294,8 @@ function bind(gender, ctx, rebind) {
 // Loads grammar files through `read(path)`, which returns a file's text.
 // Word lists are found from the slot names that aren't rules, so no manifest is needed.
 export async function load(read, onProgress = () => {}) {
-  const [templatesText, rulesText] = await Promise.all([read("templates.txt"), read("rules.txt")]);
+  const [templatesText, rulesText, neverTogetherText] = await Promise.all(
+    ["templates.txt", "rules.txt", "never_together.txt"].map((path) => read(path)));
   const templates = lines(templatesText).map(parseAlternative);
   const rules = parseRules(rulesText);
   const names = new Set();
@@ -294,5 +307,5 @@ export async function load(read, onProgress = () => {}) {
     onProgress(++done, lists.length);
     return [name, entries];
   })));
-  return new Grammar(templates, rules, lexicon);
+  return new Grammar(templates, rules, lexicon, parseNeverTogether(neverTogetherText));
 }

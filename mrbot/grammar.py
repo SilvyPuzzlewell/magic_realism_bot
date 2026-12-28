@@ -156,6 +156,13 @@ def _parse_alternative(line):
     return Alternative(parse(line), weight, line, gender)
 
 
+def _parse_never_together(text):
+    lines = [line.strip() for line in text.splitlines()]
+    body = " ".join(line for line in lines if line and not line.startswith("#"))
+    groups = re.split(r"(?:^|\s+)\w+ = ", body)[1:]
+    return [re.compile("|".join(re.split(r"\s+\|\s+", group)), re.I) for group in groups]
+
+
 def _head(seq):
     """Index of the node a plural modifier applies to: the last slot or choice."""
     for i in range(len(seq) - 1, -1, -1):
@@ -173,10 +180,11 @@ class _Ctx:
 
 
 class Grammar:
-    def __init__(self, templates, rules, lexicon):
+    def __init__(self, templates, rules, lexicon, never_together=()):
         self.templates = templates
         self.rules = rules
         self.lexicon = lexicon
+        self.never_together = never_together
         clash = set(rules) & set(lexicon)
         if clash:
             raise GrammarError(f"defined as both rule and word list: {sorted(clash)}")
@@ -225,7 +233,10 @@ class Grammar:
                 text, _, plural = (p.strip() for p in line.partition(" / "))
                 entries.append(Entry(text, plural or None, gender))
             lexicon[path.stem] = entries
-        return cls(templates, rules, lexicon)
+
+        path = root / "never_together.txt"
+        never_together = _parse_never_together(path.read_text(encoding="utf-8")) if path.exists() else ()
+        return cls(templates, rules, lexicon, never_together)
 
     def missing_names(self):
         """Slot names referenced somewhere but defined nowhere."""
@@ -246,15 +257,25 @@ class Grammar:
                 walk(alt.seq)
         return sorted(used - set(self.rules) - set(self.lexicon))
 
+    def forbidden(self, text):
+        """Whether the text combines everything never_together.txt says must stay apart."""
+        return bool(self.never_together) and all(rx.search(text) for rx in self.never_together)
+
     def generate(self, rng=None, max_len=140, attempts=50):
         rng = rng or random.Random()
         weights = [t.weight for t in self.templates]
+        too_long = None
         for _ in range(attempts):
             template = rng.choices(self.templates, weights)[0]
             text = self.expand(template.seq, rng)
+            if self.forbidden(text):
+                continue
             if len(text) <= max_len:
                 return text
-        return text
+            too_long = text
+        if too_long is None:
+            raise GrammarError(f"every one of {attempts} attempts was forbidden")
+        return too_long
 
     def expand(self, seq, rng):
         return clean(self._seq(seq, _Ctx(rng), plural=False))

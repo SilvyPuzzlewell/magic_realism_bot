@@ -1,0 +1,12 @@
+# A tweet that matches every group here is thrown away and rolled again.
+# Case-insensitive regular expressions, shared by Python and the browser. Lines starting "|" continue a group.
+
+# "They have one child: a daughter who…" follows a marriage, so it only counts if the rest is sexual.
+minor = \b(?:[1-9]|1[0-7])[- ]years?[- ]old | \bteen | \b(?:boy|girl|kid)s?\b | \byoung\b | \bbab(?:y|ies)\b | newborn | infan | adolescen
+  | (?<!\bone )child | (?<!\bone child: a )\b(?:son|daughter)s?\b | \bone child:.*(?:\bsex|erotic|porn|fetish)
+  | Alice in Wonderland | Sailor Moon | Sesame Street
+sexual = \bsex(?!tant|ism) | intercourse | erotic | porn | fetish | masturbat | \bnaked | pubic | Grindr | brothel | courtesan | exotic danc | massage parlor
+  | \blovers?\b | love affair | \bin love\b | love with | \b(?:make|makes|making) love | \blove every | polyamor
+  | \bkiss | flirt | \bmarr(?:y|ies|ied|iage) | wedding | divorce | boyfriend | girlfriend | relationship with | pregnan | arous | \blust
+  | \btouch | \btast(?:e|es|ing)\b | \bsmell | dripping wet | strip club | clothes off | geisha | Tinder | \bbras?\b | bikini | condom | semen
+  | \banus | asshole | breast | foreskin | groin | hymen | nipple | pelvi | penis | scrotum | testicle | vagina | vulva | gonorrh | syphilis | philia

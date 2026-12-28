@@ -59,8 +59,8 @@ can produce it word for word.
 | Tweets | First version | Now |
 | --- | --- | --- |
 | Held out, not used to build the grammar (850) | 58% | **80%** |
-| Learned from: `tweets.txt` (3,249) | 86% | 94% |
-| Learned from: `archive.txt` (3,694) | 61% | 94% |
+| Learned from: `tweets.txt` (3,249) | 86% | 93% |
+| Learned from: `archive.txt` (3,694) | 61% | 93% |
 
 The held-out score is the one to trust. The others are high partly because the vocabulary was
 mined from those same tweets. (The first version was built from `tweets.txt` alone, so
@@ -92,6 +92,18 @@ print(mrbot.load().generate())
 
 Tests: `python3 -m pytest tests`.
 
+**Posting to Bluesky.** `tools/post_bluesky.py` prints a tweet; with `--post` it publishes it. Use an
+app password (Bluesky settings, "App passwords"), never the account's own.
+
+```
+export BLUESKY_HANDLE=yourbot.bsky.social BLUESKY_APP_PASSWORD=xxxx-xxxx-xxxx-xxxx
+python3 tools/post_bluesky.py              # dry run, sends nothing
+python3 tools/post_bluesky.py --label-bot  # once: mark the account as automated
+python3 tools/post_bluesky.py --post
+```
+
+Bluesky requires fan accounts to say so in both the display name and the bio.
+
 **Browser UI.** `ui/` holds a small page and `ui/mrbot.js`, a JavaScript port of the engine that
 reads the same `grammar/` files. Run it locally with `python3 tools/serve.py`, which serves
 <http://127.0.0.1:8000/ui/> and opens your browser (`--port N`, `--no-browser`).
@@ -120,6 +132,10 @@ Alternatives take `*N` weights and an `@m`/`@f` tag that sets the pronoun gender
 for an irregular plural and `entry @m|@f|@n|@mf` for gender. An `@gender mf` line at the top
 sets a default (`mf` picks randomly). Only people-like lists carry gender. The first gendered
 slot in a tweet, normally the subject, decides the pronouns.
+
+**`grammar/never_together.txt`**: groups of regular expressions. A tweet matching every group is
+thrown away and rolled again. It keeps children out of sexual and romantic tweets, which the original
+bot didn't always do. The coverage score counts such tweets as not reproducible.
 
 ## Credits
 

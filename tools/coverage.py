@@ -104,18 +104,20 @@ def compile_template(template, strict=None):
 @functools.cache
 def _grammar():
     grammar = load()
-    return grammar.templates, [compile_template(t) for t in grammar.templates], StrictPatterns(grammar)
+    return grammar, [compile_template(t) for t in grammar.templates], StrictPatterns(grammar)
 
 
 @functools.cache
 def _strict(index):
-    templates, _, patterns = _grammar()
-    return compile_template(templates[index], patterns)
+    grammar, _, patterns = _grammar()
+    return compile_template(grammar.templates[index], patterns)
 
 
 def match(tweet, strict):
     """Return (template source, captured slots) for the first template that fits, or None."""
-    templates, loose, _ = _grammar()
+    grammar, loose, _ = _grammar()
+    if strict and grammar.forbidden(tweet):
+        return None
     for i, (rx, groups) in enumerate(loose):
         m = rx.match(tweet)
         # Exact patterns are huge, so only build and try those whose shape already fits.
@@ -123,7 +125,7 @@ def match(tweet, strict):
             rx, groups = _strict(i)
             m = rx.match(tweet)
         if m:
-            return templates[i].source, [(slot, m[g]) for g, slot in groups if m[g] is not None]
+            return grammar.templates[i].source, [(slot, m[g]) for g, slot in groups if m[g] is not None]
     return None
 
 
@@ -166,7 +168,7 @@ def main():
 
     covered = len(tweets) - len(unmatched)
     print(f"{covered}/{len(tweets)} real tweets ({covered / len(tweets):.0%}) match a template")
-    print(f"{len(used)}/{len(_grammar()[0])} templates match at least one real tweet")
+    print(f"{len(used)}/{len(_grammar()[0].templates)} templates match at least one real tweet")
     if args.unmatched:
         print("\n".join(unmatched))
     if args.write_weights:
