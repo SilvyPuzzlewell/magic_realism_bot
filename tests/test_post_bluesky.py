@@ -1,4 +1,5 @@
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -53,3 +54,15 @@ def test_labelling_as_a_bot_keeps_the_rest_of_the_profile(calls):
         "avatar": "picture",
         "labels": {"$type": "com.atproto.label.defs#selfLabels", "values": [{"val": "bot"}]},
     }
+
+
+@pytest.mark.parametrize("hours_ago, posts", [(1, False), (5, True)])
+def test_min_hours_posts_only_when_the_last_post_is_old_enough(monkeypatch, hours_ago, posts):
+    last = (datetime.now(timezone.utc) - timedelta(hours=hours_ago)).isoformat().replace("+00:00", "Z")
+    published = []
+    monkeypatch.setattr(sys, "argv", ["post_bluesky.py", "--post", "--min-hours", "4"])
+    monkeypatch.setattr(post_bluesky, "login", lambda: SESSION)
+    monkeypatch.setattr(post_bluesky, "call", lambda *a, **k: {"records": [{"value": {"createdAt": last}}]})
+    monkeypatch.setattr(post_bluesky, "publish", lambda session, text: published.append(text))
+    post_bluesky.main()
+    assert bool(published) == posts

@@ -2,7 +2,8 @@ name: Post to Bluesky
 
 on:
   schedule:
-    - cron: "17 */4 * * *"  # off the hour, when GitHub's scheduler is less busy
+    # GitHub delays or drops many scheduled runs, so try hourly and let --min-hours space the posts.
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,7 +17,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      - run: python3 tools/post_bluesky.py --post
+      # Just under 4, so that a run arriving slightly early does not wait another hour.
+      - run: python3 tools/post_bluesky.py --post --min-hours ${{ github.event_name == 'schedule' && '3.75' || '0' }}
         env:
           BLUESKY_HANDLE: magicrealismbot.bsky.social
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}

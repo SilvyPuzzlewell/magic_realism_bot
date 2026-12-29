@@ -2,9 +2,10 @@
 
     python3 tools/post_bluesky.py               # dry run: print a tweet, send nothing
     python3 tools/post_bluesky.py --post        # publish a tweet
+    python3 tools/post_bluesky.py --post --min-hours 4   # only if the last post is that old
     python3 tools/post_bluesky.py --label-bot   # run once: mark the account as automated
 
-The last two read BLUESKY_HANDLE and BLUESKY_APP_PASSWORD from the environment.
+All but the dry run read BLUESKY_HANDLE and BLUESKY_APP_PASSWORD from the environment.
 """
 
 import argparse
@@ -66,6 +67,16 @@ def publish(session, text):
     return f"https://bsky.app/profile/{session['handle']}/post/{created['uri'].rsplit('/', 1)[1]}"
 
 
+def hours_since_last_post(session):
+    """Return the age of the account's newest post, or infinity if it has none."""
+    records = call("com.atproto.repo.listRecords", session["accessJwt"],
+                   repo=session["did"], collection="app.bsky.feed.post", limit=1)["records"]
+    if not records:
+        return float("inf")
+    last = datetime.fromisoformat(records[0]["value"]["createdAt"])
+    return (datetime.now(timezone.utc) - last).total_seconds() / 3600
+
+
 def label_bot(session):
     """Add the "bot" self-label to the profile, keeping everything else on it."""
     where = {"repo": session["did"], "collection": "app.bsky.actor.profile", "rkey": "self"}
@@ -84,6 +95,8 @@ def main():
     mode = ap.add_mutually_exclusive_group()
     mode.add_argument("--post", action="store_true", help="publish instead of only printing")
     mode.add_argument("--label-bot", action="store_true", help="mark the account as automated")
+    ap.add_argument("--min-hours", type=float, default=0, metavar="H",
+                    help="with --post: do nothing if the last post is younger than this")
     args = ap.parse_args()
 
     if args.label_bot:
@@ -95,8 +108,17 @@ def main():
     text = grammar.generate()
     if len(text) > MAX_LEN or grammar.forbidden(text):
         sys.exit("Refusing to post an unsuitable tweet.")
+    if not args.post:
+        print(text)
+        print("(dry run, nothing was posted)")
+        return
+
+    session = login()
+    if args.min_hours and (age := hours_since_last_post(session)) < args.min_hours:
+        print(f"The last post is {age:.1f} hours old, nothing was posted.")
+        return
     print(text)
-    print(publish(login(), text) if args.post else "(dry run, nothing was posted)")
+    print(publish(session, text))
 
 
 if __name__ == "__main__":
